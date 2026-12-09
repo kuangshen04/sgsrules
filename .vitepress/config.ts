@@ -1,5 +1,11 @@
 import { defineConfig } from 'vitepress'
 
+// GitHub Pages 的「项目站点」部署在 https://<user>.github.io/<repo>/ 下，
+// 需要把 base 设成 /<repo>/；本地开发与自定义域名保持 /。
+// 优先级：VITEPRESS_BASE 环境变量 > CI 中的 GITHUB_REPOSITORY > /
+const repo = process.env.GITHUB_REPOSITORY?.split('/')[1]
+const base = process.env.VITEPRESS_BASE || (repo ? `/${repo}/` : '/')
+
 const ch04Events = [
   ['2.1 技能的使用事件', '/book/ch04/2-01-skill-use'],
   ['2.2 需要使用牌事件', '/book/ch04/2-02-need-use-card'],
@@ -24,6 +30,7 @@ const ch04Events = [
 
 export default defineConfig({
   srcDir: 'docs',
+  base,
   title: '三国杀官方规则集',
   description: '《三国杀游戏机制的创建与研究》· 凌天翼 著 · Markdown 版',
   lang: 'zh-CN',

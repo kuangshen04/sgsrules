@@ -1,0 +1,78 @@
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+  workflow_dispatch:
+
+# 同一时间只跑一次部署，且不打断进行中的部署，避免线上站点半成品。
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  build:
+    name: Build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          # 完整历史：VitePress 的 lastUpdated 等特性依赖 commit 时间
+          fetch-depth: 0
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        # 版本取自 package.json 的 packageManager 字段
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      # 读取仓库的 Pages 配置（项目站点为 /<repo>，自定义域名为空）。
+      # enablement: true 会在 Pages 尚未启用时自动把发布源设为 GitHub Actions，
+      # 首次运行不必先去 Settings → Pages 手动配置；若组织策略禁止自动启用，删掉这一行再手动开启即可。
+      - name: Configure Pages
+        id: pages
+        if: github.event_name != 'pull_request'
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build site
+        env:
+          # PR 构建时该步骤被跳过，取值退化为 "/"；config.ts 里还有
+          # 基于 GITHUB_REPOSITORY 的兜底推导。
+          VITEPRESS_BASE: ${{ steps.pages.outputs.base_path }}/
+        run: pnpm docs:build
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .vitepress/dist
+
+  deploy:
+    name: Deploy
+    needs: build
+    # 只有 push 到 master 或手动触发才真正上线；PR 仅做构建校验
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
