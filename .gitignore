@@ -1,0 +1,7 @@
+node_modules/
+.vitepress/dist
+.vitepress/cache
+三国杀官方规则集V2.2.pdf
+
+# OCR 中间产物（页面图片、OCR 结果、裁剪图、草稿）
+_work/
