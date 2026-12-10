@@ -1,0 +1,7021 @@
+{
+  "meta": {
+    "source": "index.html",
+    "sourceBytes": 1327664,
+    "siteTitle": "三国杀游戏规则体系",
+    "siteSubtitle": "v3.0.2 周年版 designed by 天气真好",
+    "generator": "TiddlyWiki 2.8.1",
+    "extractedAt": "2026-12-10T16:09:04+08:00",
+    "counts": {
+      "heroes": 192,
+      "cards": 48,
+      "heroVersions": 362,
+      "cardVersions": 173
+    },
+    "packCodeNames": {
+      "标": "标准版",
+      "破": "界限突破",
+      "军": "军争篇",
+      "EX": "EX",
+      "SP": "SP",
+      "国标": "国战标准版",
+      "国势": "国战势包",
+      "国阵": "国战阵包",
+      "3v3": "3v3",
+      "1v1": "1v1",
+      "S": "英文版（Standard）"
+    },
+    "corrections": [
+      {
+        "title": "仁王盾",
+        "field": "subtype",
+        "from": "武器",
+        "to": "防具",
+        "reason": "条目「子类」列误作「武器」；站内《游戏牌》图例归为防具，英文行作 Armor"
+      },
+      {
+        "title": "八卦阵",
+        "field": "subtype",
+        "from": "武器",
+        "to": "防具",
+        "reason": "条目「子类」列误作「武器」；站内《游戏牌》图例归为防具，英文行作 Armor"
+      },
+      {
+        "title": "白银狮子",
+        "field": "subtype",
+        "from": "武器",
+        "to": "防具",
+        "reason": "条目「子类」列误作「武器」；站内《游戏牌》图例归为防具，英文行作 Armor"
+      },
+      {
+        "title": "藤甲",
+        "field": "subtype",
+        "from": "武器",
+        "to": "防具",
+        "reason": "条目「子类」列误作「武器」；站内《游戏牌》图例归为防具，英文行作 Armor"
+      }
+    ],
+    "warnings": [
+      "[卡牌] 仁王盾: 子类原文作『武器』，已更正为『防具』",
+      "[卡牌] 八卦阵: 子类原文作『武器』，已更正为『防具』",
+      "[卡牌] 无懈可击/国标: 小计 3 与花色明细 2 不符（原文如此，已按花色列出）",
+      "[卡牌] 白银狮子: 子类原文作『武器』，已更正为『防具』",
+      "[卡牌] 藤甲: 子类原文作『武器』，已更正为『防具』",
+      "[卡牌] 过河拆桥/标: 小计 5 与花色明细 6 不符（原文如此，已按花色列出）",
+      "[卡牌] 过河拆桥/3v3: 小计 5 与花色明细 6 不符（原文如此，已按花色列出）",
+      "[卡牌] 过河拆桥/S: 小计 5 与花色明细 6 不符（原文如此，已按花色列出）"
+    ]
+  },
+  "cards": [
+    {
+      "title": "+1坐骑",
+      "name": "+1坐骑",
+      "nameEn": "+1 Mount",
+      "names": [
+        "+1坐骑"
+      ],
+      "category": "装备牌",
+      "categoryEn": "Equipment",
+      "subtype": "坐骑",
+      "subtypeEn": "Mount",
+      "packs": [
+        "标",
+        "军",
+        "国标",
+        "3v3"
+      ],
+      "packNames": [
+        "标准版",
+        "军争篇",
+        "国战标准版",
+        "3v3"
+      ],
+      "packsEn": [
+        "S"
+      ],
+      "countsByPack": {
+        "标": 3,
+        "军": 1,
+        "国标": 3,
+        "3v3": 3
+      },
+      "countsByPackEn": {
+        "S": 3
+      },
+      "mainCount": 3,
+      "attackRange": null,
+      "versions": [
+        {
+          "code": null,
+          "name": "+1坐骑",
+          "category": "装备牌",
+          "subtype": "坐骑",
+          "pack": "标",
+          "packName": "标准版",
+          "count": 3,
+          "suitCount": 3,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "5"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♥",
+              "ranks": [
+                "K"
+              ],
+              "color": "红"
+            },
+            {
+              "suit": "♣",
+              "ranks": [
+                "5"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "绝影♠(5) 爪黄飞电♥(K) 的卢♣(5)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "+1坐骑",
+          "category": "装备牌",
+          "subtype": "坐骑",
+          "pack": "军",
+          "packName": "军争篇",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♦",
+              "ranks": [
+                "K"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "骅骝♦(K)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "+1坐骑",
+          "category": "装备牌",
+          "subtype": "坐骑",
+          "pack": "国标",
+          "packName": "国战标准版",
+          "count": 3,
+          "suitCount": 3,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "5"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♥",
+              "ranks": [
+                "K"
+              ],
+              "color": "红"
+            },
+            {
+              "suit": "♣",
+              "ranks": [
+                "5"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "绝影♠(5) 爪黄飞电♥(K) 的卢♣(5)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "+1坐骑",
+          "category": "装备牌",
+          "subtype": "坐骑",
+          "pack": "3v3",
+          "packName": "3v3",
+          "count": 3,
+          "suitCount": 3,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "5"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♥",
+              "ranks": [
+                "K"
+              ],
+              "color": "红"
+            },
+            {
+              "suit": "♣",
+              "ranks": [
+                "5"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "绝影♠(5) 爪黄飞电♥(K) 的卢♣(5)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "+1 Mount",
+          "category": "Equipment",
+          "subtype": "Mount",
+          "pack": "S",
+          "packName": "英文版（Standard）",
+          "count": 3,
+          "suitCount": 3,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "5"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♥",
+              "ranks": [
+                "K"
+              ],
+              "color": "红"
+            },
+            {
+              "suit": "♣",
+              "ranks": [
+                "5"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "Shadowrunner ♠(5) Yellow Flash ♥(K) Hex Mark ♣(5)",
+          "lang": "en"
+        }
+      ],
+      "descriptions": {
+        "标准 & 国战 & 3v3": "锁定技。其他角色与你的距离+1。"
+      },
+      "english": "Your range when being targeted by other Heroes is always plus 1(+1)",
+      "tags": [
+        "装备牌"
+      ],
+      "raw": "|!类别|!子类|!名称|!所属包|!小计|!花色|\n| 装备牌 | 坐骑 | +1坐骑 | 标 | 3 |绝影♠(5) 爪黄飞电@@color:red;♥@@(K) 的卢♣(5)|\n|~|~|~| 军 | 1 |骅骝@@color:red;♦@@(K)|\n|~| 坐骑 | +1坐骑 | 国标 | 3 |绝影♠(5) 爪黄飞电@@color:red;♥@@(K) 的卢♣(5)|\n|~| 坐骑 | +1坐骑 | 3v3 | 3 |绝影♠(5) 爪黄飞电@@color:red;♥@@(K) 的卢♣(5)|\n| Equipment | Mount | +1 Mount | S | 3 |Shadowrunner ♠(5) Yellow Flash @@color:red;♥@@(K) Hex Mark ♣(5)|\n!游戏牌描述\n!!标准 & 国战 & 3v3\n''锁定技''。其他角色与你的距离+1。\n!!English\nYour range when being targeted by other Heroes is always plus 1(+1)",
+      "source": "index.html"
+    },
+    {
+      "title": "-1坐骑",
+      "name": "-1坐骑",
+      "nameEn": "-1 Mount",
+      "names": [
+        "-1坐骑"
+      ],
+      "category": "装备牌",
+      "categoryEn": "Equipment",
+      "subtype": "坐骑",
+      "subtypeEn": "Mount",
+      "packs": [
+        "标",
+        "国标",
+        "3v3"
+      ],
+      "packNames": [
+        "标准版",
+        "国战标准版",
+        "3v3"
+      ],
+      "packsEn": [
+        "S"
+      ],
+      "countsByPack": {
+        "标": 3,
+        "国标": 3,
+        "3v3": 3
+      },
+      "countsByPackEn": {
+        "S": 3
+      },
+      "mainCount": 3,
+      "attackRange": null,
+      "versions": [
+        {
+          "code": null,
+          "name": "-1坐骑",
+          "category": "装备牌",
+          "subtype": "坐骑",
+          "pack": "标",
+          "packName": "标准版",
+          "count": 3,
+          "suitCount": 3,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "K"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♥",
+              "ranks": [
+                "5"
+              ],
+              "color": "红"
+            },
+            {
+              "suit": "♦",
+              "ranks": [
+                "K"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "大宛♠(K) 赤兔♥(5) 紫骍♦(K)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "-1坐骑",
+          "category": "装备牌",
+          "subtype": "坐骑",
+          "pack": "国标",
+          "packName": "国战标准版",
+          "count": 3,
+          "suitCount": 3,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "K"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♥",
+              "ranks": [
+                "5"
+              ],
+              "color": "红"
+            },
+            {
+              "suit": "♦",
+              "ranks": [
+                "K"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "大宛♠(K) 赤兔♥(5) 紫骍♦(K)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "-1坐骑",
+          "category": "装备牌",
+          "subtype": "坐骑",
+          "pack": "3v3",
+          "packName": "3v3",
+          "count": 3,
+          "suitCount": 3,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "K"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♥",
+              "ranks": [
+                "5"
+              ],
+              "color": "红"
+            },
+            {
+              "suit": "♦",
+              "ranks": [
+                "K"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "大宛♠(K) 赤兔♥(5) 紫骍♦(K)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "-1 Mount",
+          "category": "Equipment",
+          "subtype": "Mount",
+          "pack": "S",
+          "packName": "英文版（Standard）",
+          "count": 3,
+          "suitCount": 3,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "K"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♥",
+              "ranks": [
+                "5"
+              ],
+              "color": "红"
+            },
+            {
+              "suit": "♦",
+              "ranks": [
+                "K"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "Ferghana Horse ♠(K) Red Hare ♥(5) Violet Stallion ♦(K)",
+          "lang": "en"
+        }
+      ],
+      "descriptions": {
+        "标准 & 国战 & 3v3": "锁定技。你与其他角色的距离-1。"
+      },
+      "english": "Your range when targeting other Heroes is always minus 1(-1).",
+      "tags": [
+        "装备牌"
+      ],
+      "raw": "|!类别|!子类|!名称|!所属包|!小计|!花色|\n| 装备牌 | 坐骑 | -1坐骑 | 标 | 3 |大宛♠(K) 赤兔@@color:red;♥@@(5) 紫骍@@color:red;♦@@(K)|\n|~| 坐骑 | -1坐骑 | 国标 | 3 |大宛♠(K) 赤兔@@color:red;♥@@(5) 紫骍@@color:red;♦@@(K)|\n|~| 坐骑 | -1坐骑 | 3v3 | 3 |大宛♠(K) 赤兔@@color:red;♥@@(5) 紫骍@@color:red;♦@@(K)|\n| Equipment | Mount | -1 Mount | S | 3 |Ferghana Horse ♠(K) Red Hare @@color:red;♥@@(5) Violet Stallion @@color:red;♦@@(K)|\n!游戏牌描述\n!!标准 & 国战 & 3v3\n''锁定技''。你与其他角色的距离-1。\n!!English\nYour range when targeting other Heroes is always minus 1(-1).",
+      "source": "index.html"
+    },
+    {
+      "title": "万箭齐发",
+      "name": "万箭齐发",
+      "nameEn": "Arrow Barrage",
+      "names": [
+        "万箭齐发"
+      ],
+      "category": "锦囊牌",
+      "categoryEn": "Scroll",
+      "subtype": "非延时",
+      "subtypeEn": "Undelayed",
+      "packs": [
+        "标",
+        "国标",
+        "3v3",
+        "1v1"
+      ],
+      "packNames": [
+        "标准版",
+        "国战标准版",
+        "3v3",
+        "1v1"
+      ],
+      "packsEn": [
+        "S"
+      ],
+      "countsByPack": {
+        "标": 1,
+        "国标": 1,
+        "3v3": 1,
+        "1v1": 1
+      },
+      "countsByPackEn": {
+        "S": 1
+      },
+      "mainCount": 1,
+      "attackRange": null,
+      "versions": [
+        {
+          "code": null,
+          "name": "万箭齐发",
+          "category": "锦囊牌",
+          "subtype": "非延时",
+          "pack": "标",
+          "packName": "标准版",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♥",
+              "ranks": [
+                "A"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♥(A)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "万箭齐发",
+          "category": "锦囊牌",
+          "subtype": "非延时",
+          "pack": "国标",
+          "packName": "国战标准版",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♥",
+              "ranks": [
+                "A"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♥(A)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "万箭齐发",
+          "category": "锦囊牌",
+          "subtype": "非延时",
+          "pack": "3v3",
+          "packName": "3v3",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♥",
+              "ranks": [
+                "A"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♥(A)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "万箭齐发",
+          "category": "锦囊牌",
+          "subtype": "非延时",
+          "pack": "1v1",
+          "packName": "1v1",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♥",
+              "ranks": [
+                "A"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♥(A)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "Arrow Barrage",
+          "category": "Scroll",
+          "subtype": "Undelayed",
+          "pack": "S",
+          "packName": "英文版（Standard）",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♥",
+              "ranks": [
+                "A"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♥(A)",
+          "lang": "en"
+        }
+      ],
+      "descriptions": {
+        "标准 & 国战": "出牌阶段，对所有其他角色使用。目标角色需打出【闪】，否则受到你造成的1点伤害。",
+        "3v3": "出牌阶段，对所有其他角色使用。（声明使用牌时）你选择此牌的结算顺序。目标角色需打出【闪】，否则受到你造成的1点伤害。",
+        "1v1": "出牌阶段，对对手使用。目标角色需打出【闪】，否则受到你造成的1点伤害。"
+      },
+      "english": "Play Phase\nTarget: All other Heroes\nEffect: All other Heroes in turn order must play a \"Dodge\" or take 1 damage.",
+      "tags": [
+        "锦囊牌"
+      ],
+      "raw": "|!类别|!子类|!名称|!所属包|!小计|!花色|\n| 锦囊牌 | 非延时 | 万箭齐发 | 标 | 1 |@@color:red;♥@@(A)|\n|~| 非延时 | 万箭齐发 | 国标 | 1 |@@color:red;♥@@(A)|\n|~| 非延时 | 万箭齐发 | 3v3 | 1 |@@color:red;♥@@(A)|\n|~| 非延时 | 万箭齐发 | 1v1 | 1 |@@color:red;♥@@(A)|\n| Scroll | Undelayed | Arrow Barrage | S | 1 |@@color:red;♥@@(A)|\n!游戏牌描述\n!!标准 & 国战\n出牌阶段，对所有其他角色使用。目标角色需打出【闪】，否则受到你造成的1点伤害。\n!!3v3\n出牌阶段，对所有其他角色使用。（声明使用牌时）你选择此牌的结算顺序。目标角色需打出【闪】，否则受到你造成的1点伤害。\n!!1v1\n出牌阶段，对对手使用。目标角色需打出【闪】，否则受到你造成的1点伤害。\n!!English\nPlay Phase\nTarget: All other Heroes\nEffect: All other Heroes in turn order must play a \"Dodge\" or take 1 damage.",
+      "source": "index.html"
+    },
+    {
+      "title": "丈八蛇矛",
+      "name": "丈八蛇矛",
+      "nameEn": "Eighteen-span Viper Spear",
+      "names": [
+        "丈八蛇矛"
+      ],
+      "category": "装备牌",
+      "categoryEn": "Equipment",
+      "subtype": "武器",
+      "subtypeEn": "Weapon",
+      "packs": [
+        "标",
+        "国标",
+        "3v3",
+        "1v1"
+      ],
+      "packNames": [
+        "标准版",
+        "国战标准版",
+        "3v3",
+        "1v1"
+      ],
+      "packsEn": [
+        "S"
+      ],
+      "countsByPack": {
+        "标": 1,
+        "国标": 1,
+        "3v3": 1,
+        "1v1": 1
+      },
+      "countsByPackEn": {
+        "S": 1
+      },
+      "mainCount": 1,
+      "attackRange": 3,
+      "versions": [
+        {
+          "code": null,
+          "name": "丈八蛇矛",
+          "category": "装备牌",
+          "subtype": "武器",
+          "pack": "标",
+          "packName": "标准版",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "Q"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(Q)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "丈八蛇矛",
+          "category": "装备牌",
+          "subtype": "武器",
+          "pack": "国标",
+          "packName": "国战标准版",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "Q"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(Q)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "丈八蛇矛",
+          "category": "装备牌",
+          "subtype": "武器",
+          "pack": "3v3",
+          "packName": "3v3",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "Q"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(Q)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "丈八蛇矛",
+          "category": "装备牌",
+          "subtype": "武器",
+          "pack": "1v1",
+          "packName": "1v1",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "Q"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(Q)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "Eighteen-span Viper Spear",
+          "category": "Equipment",
+          "subtype": "Weapon",
+          "pack": "S",
+          "packName": "英文版（Standard）",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "Q"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(Q)",
+          "lang": "en"
+        }
+      ],
+      "descriptions": {
+        "标准 & 国战 & 3v3 & 1v1": "你可以将两张手牌当【杀】使用或打出。\n（攻击范围：3）"
+      },
+      "english": "You may treat two hand cards as a \"Strike\" to use or play.\n(Attack Range: 3)",
+      "tags": [
+        "装备牌"
+      ],
+      "raw": "|!类别|!子类|!名称|!所属包|!小计|!花色|\n| 装备牌 | 武器 | 丈八蛇矛 | 标 | 1 |♠(Q)|\n|~| 武器 | 丈八蛇矛 | 国标 | 1 |♠(Q)|\n|~| 武器 | 丈八蛇矛 | 3v3 | 1 |♠(Q)|\n|~| 武器 | 丈八蛇矛 | 1v1 | 1 |♠(Q)|\n| Equipment | Weapon | Eighteen-span Viper Spear | S | 1 |♠(Q)|\n!游戏牌描述\n!!标准 & 国战 & 3v3 & 1v1\n你可以将两张手牌当【杀】使用或打出。\n（攻击范围：3）\n!!English\nYou may treat two hand cards as a \"Strike\" to use or play.\n(Attack Range: 3)",
+      "source": "index.html"
+    },
+    {
+      "title": "三尖两刃刀",
+      "name": "三尖两刃刀",
+      "nameEn": null,
+      "names": [
+        "三尖两刃刀"
+      ],
+      "category": "装备牌",
+      "categoryEn": null,
+      "subtype": "武器",
+      "subtypeEn": null,
+      "packs": [
+        "国标"
+      ],
+      "packNames": [
+        "国战标准版"
+      ],
+      "packsEn": [],
+      "countsByPack": {
+        "国标": 1
+      },
+      "countsByPackEn": {},
+      "mainCount": 1,
+      "attackRange": 3,
+      "versions": [
+        {
+          "code": null,
+          "name": "三尖两刃刀",
+          "category": "装备牌",
+          "subtype": "武器",
+          "pack": "国标",
+          "packName": "国战标准版",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♦",
+              "ranks": [
+                "Q"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♦(Q)",
+          "lang": "zh"
+        }
+      ],
+      "descriptions": {
+        "国战": "每当你使用【杀】对目标角色造成伤害后，你可以弃置一张手牌并选择目标角色距离为1的一名其他角色，对该角色造成1点伤害。\n（攻击范围：3）"
+      },
+      "english": null,
+      "tags": [
+        "装备牌"
+      ],
+      "raw": "|!类别|!子类|!名称|!所属包|!小计|!花色|\n| 装备牌 | 武器 | 三尖两刃刀 | 国标 | 1 |@@color:red;♦@@(Q)|\n!游戏牌描述\n!!国战\n每当你使用【杀】对目标角色造成伤害后，你可以弃置一张手牌并选择目标角色距离为1的一名其他角色，对该角色造成1点伤害。\n（攻击范围：3）",
+      "source": "index.html"
+    },
+    {
+      "title": "乐不思蜀",
+      "name": "乐不思蜀",
+      "nameEn": "Contentment",
+      "names": [
+        "乐不思蜀"
+      ],
+      "category": "锦囊牌",
+      "categoryEn": "Scroll",
+      "subtype": "延时",
+      "subtypeEn": "Delayed",
+      "packs": [
+        "标",
+        "国标",
+        "3v3",
+        "1v1"
+      ],
+      "packNames": [
+        "标准版",
+        "国战标准版",
+        "3v3",
+        "1v1"
+      ],
+      "packsEn": [
+        "S"
+      ],
+      "countsByPack": {
+        "标": 3,
+        "国标": 2,
+        "3v3": 3,
+        "1v1": 1
+      },
+      "countsByPackEn": {
+        "S": 3
+      },
+      "mainCount": 3,
+      "attackRange": null,
+      "versions": [
+        {
+          "code": null,
+          "name": "乐不思蜀",
+          "category": "锦囊牌",
+          "subtype": "延时",
+          "pack": "标",
+          "packName": "标准版",
+          "count": 3,
+          "suitCount": 3,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "6"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♥",
+              "ranks": [
+                "6"
+              ],
+              "color": "红"
+            },
+            {
+              "suit": "♣",
+              "ranks": [
+                "6"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(6) ♥(6) ♣(6)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "乐不思蜀",
+          "category": "锦囊牌",
+          "subtype": "延时",
+          "pack": "国标",
+          "packName": "国战标准版",
+          "count": 2,
+          "suitCount": 2,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♥",
+              "ranks": [
+                "6"
+              ],
+              "color": "红"
+            },
+            {
+              "suit": "♣",
+              "ranks": [
+                "6"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♥(6) ♣(6)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "乐不思蜀",
+          "category": "锦囊牌",
+          "subtype": "延时",
+          "pack": "3v3",
+          "packName": "3v3",
+          "count": 3,
+          "suitCount": 3,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "6"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♥",
+              "ranks": [
+                "6"
+              ],
+              "color": "红"
+            },
+            {
+              "suit": "♣",
+              "ranks": [
+                "6"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(6) ♥(6) ♣(6)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "乐不思蜀",
+          "category": "锦囊牌",
+          "subtype": "延时",
+          "pack": "1v1",
+          "packName": "1v1",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♥",
+              "ranks": [
+                "6"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♥(6)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "Contentment",
+          "category": "Scroll",
+          "subtype": "Delayed",
+          "pack": "S",
+          "packName": "英文版（Standard）",
+          "count": 3,
+          "suitCount": 3,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "6"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♥",
+              "ranks": [
+                "6"
+              ],
+              "color": "红"
+            },
+            {
+              "suit": "♣",
+              "ranks": [
+                "6"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(6) ♥(6) ♣(6)",
+          "lang": "en"
+        }
+      ],
+      "descriptions": {
+        "标准 & 国战 & 3v3": "出牌阶段，对一名其他角色使用。目标角色判定，若结果不为红桃，该角色跳过出牌阶段。",
+        "1v1": "出牌阶段，对对手使用。目标角色判定，若结果不为红桃，该角色跳过出牌阶段。"
+      },
+      "english": "During play phase\nTarget: Another Hero\nEffect: During target's judgment phase, reveal the top card of the deck as a judgment if the suit is not ♥, target Hero skips his/her play phase!",
+      "tags": [
+        "锦囊牌"
+      ],
+      "raw": "|!类别|!子类|!名称|!所属包|!小计|!花色|\n| 锦囊牌 | 延时 | 乐不思蜀 | 标 | 3 |♠(6) @@color:red;♥@@(6) ♣(6)|\n|~| 延时 | 乐不思蜀 | 国标 | 2 |@@color:red;♥@@(6) ♣(6)|\n|~| 延时 | 乐不思蜀 | 3v3 | 3 |♠(6) @@color:red;♥@@(6) ♣(6)|\n|~| 延时 | 乐不思蜀 | 1v1 | 1 |@@color:red;♥@@(6)|\n| Scroll | Delayed | Contentment | S | 3 |♠(6) @@color:red;♥@@(6) ♣(6)|\n!游戏牌描述\n!!标准 & 国战 & 3v3\n出牌阶段，对一名其他角色使用。目标角色判定，若结果不为红桃，该角色跳过出牌阶段。\n!!1v1\n出牌阶段，对对手使用。目标角色判定，若结果不为红桃，该角色跳过出牌阶段。\n!!English\nDuring play phase\nTarget: Another Hero\nEffect: During target's judgment phase, reveal the top card of the deck as a judgment if the suit is not @@color:red;♥@@, target Hero skips his/her play phase!",
+      "source": "index.html"
+    },
+    {
+      "title": "五虎将大旗",
+      "name": "五虎将大旗",
+      "nameEn": null,
+      "names": [
+        "五虎将大旗"
+      ],
+      "category": "标志牌",
+      "categoryEn": null,
+      "subtype": null,
+      "subtypeEn": null,
+      "packs": [],
+      "packNames": [],
+      "packsEn": [],
+      "countsByPack": {},
+      "countsByPackEn": {},
+      "mainCount": null,
+      "versions": [
+        {
+          "code": "G.EMA 001",
+          "name": "五虎将大旗",
+          "category": "标志牌",
+          "subtype": null,
+          "pack": null,
+          "packName": null,
+          "count": null,
+          "suitCount": 0,
+          "countMatchesSuits": null,
+          "cards": [],
+          "rawSuit": null,
+          "lang": "zh"
+        }
+      ],
+      "descriptions": {
+        "默认": "存活的蜀势力角色拥有的下列技能分别视为：\n武圣——你可以将一张牌当【杀】使用或打出。\n咆哮——🔓锁定技。你使用【杀】无次数限制；每当你使用【杀】指定一个目标后，你于此【杀】结算完毕之前无视其防具。\n龙胆——你可以将一张【杀】当【闪】、一张【闪】当【杀】使用或打出，当你以此法使用或打出牌时，你摸一张牌。\n烈弓——每当你于出牌阶段内使用【杀】指定一个目标后，若其手牌数不小于你的体力值或不大于你的攻击范围，你可以令此【杀】不是【闪】的合法目标；你的攻击范围+1。\n铁骑——每当你使用【杀】指定一个目标后，你可以进行判定，若结果不为黑桃，此【杀】不是【闪】的合法目标。"
+      },
+      "english": null,
+      "tags": [
+        "标志牌"
+      ],
+      "raw": "|!编号|!名称|\n| G.EMA 001 | [[五虎将大旗]] |\n!标志描述\n存活的蜀势力角色拥有的下列技能分别视为：\n>''武圣''——你可以将一张牌当【杀】使用或打出。\n>''咆哮''——🔓''锁定技''。你使用【杀】无次数限制；每当你使用【杀】指定一个目标后，你于此【杀】结算完毕之前无视其防具。\n>''龙胆''——你可以将一张【杀】当【闪】、一张【闪】当【杀】使用或打出，当你以此法使用或打出牌时，你摸一张牌。\n>''烈弓''——每当你于出牌阶段内使用【杀】指定一个目标后，若其手牌数不小于你的体力值或不大于你的攻击范围，你可以令此【杀】不是【闪】的合法目标；你的攻击范围+1。\n>''铁骑''——每当你使用【杀】指定一个目标后，你可以进行判定，若结果不为黑桃，此【杀】不是【闪】的合法目标。",
+      "source": "index.html"
+    },
+    {
+      "title": "五谷丰登",
+      "name": "五谷丰登",
+      "nameEn": "Bountiful Harvest",
+      "names": [
+        "五谷丰登"
+      ],
+      "category": "锦囊牌",
+      "categoryEn": "Scroll",
+      "subtype": "非延时",
+      "subtypeEn": "Undelayed",
+      "packs": [
+        "标",
+        "国标",
+        "3v3"
+      ],
+      "packNames": [
+        "标准版",
+        "国战标准版",
+        "3v3"
+      ],
+      "packsEn": [
+        "S"
+      ],
+      "countsByPack": {
+        "标": 2,
+        "国标": 1,
+        "3v3": 2
+      },
+      "countsByPackEn": {
+        "S": 2
+      },
+      "mainCount": 2,
+      "attackRange": null,
+      "versions": [
+        {
+          "code": null,
+          "name": "五谷丰登",
+          "category": "锦囊牌",
+          "subtype": "非延时",
+          "pack": "标",
+          "packName": "标准版",
+          "count": 2,
+          "suitCount": 2,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♥",
+              "ranks": [
+                "3",
+                "4"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♥(3/4)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "五谷丰登",
+          "category": "锦囊牌",
+          "subtype": "非延时",
+          "pack": "国标",
+          "packName": "国战标准版",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♥",
+              "ranks": [
+                "3"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♥(3)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "五谷丰登",
+          "category": "锦囊牌",
+          "subtype": "非延时",
+          "pack": "3v3",
+          "packName": "3v3",
+          "count": 2,
+          "suitCount": 2,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♥",
+              "ranks": [
+                "3",
+                "4"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♥(3/4)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "Bountiful Harvest",
+          "category": "Scroll",
+          "subtype": "Undelayed",
+          "pack": "S",
+          "packName": "英文版（Standard）",
+          "count": 2,
+          "suitCount": 2,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♥",
+              "ranks": [
+                "3",
+                "4"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♥(3/4)",
+          "lang": "en"
+        }
+      ],
+      "descriptions": {
+        "标准 & 国战": "出牌阶段，对所有角色使用。（指定目标后）你亮出牌堆顶的X张牌（X为目标数）。目标角色获得这些牌中的一张牌。",
+        "3v3": "出牌阶段，对所有角色使用。（声明使用牌时）你选择此牌的结算顺序。（指定目标后）你亮出牌堆顶的X张牌（X为目标数）。目标角色获得这些牌中的一张牌。"
+      },
+      "english": "Play Phase\nTarget: All Heroes\nEffect: Reveal top X cards from the deck where X is the number of Heroes alive. Starting with the Hero who used this card, each Hero chooses and keeps a card in turn order from the revealed cards.",
+      "tags": [
+        "锦囊牌"
+      ],
+      "raw": "|!类别|!子类|!名称|!所属包|!小计|!花色|\n| 锦囊牌 | 非延时 | 五谷丰登 | 标 | 2 |@@color:red;♥@@(3/4)|\n|~| 非延时 | 五谷丰登 | 国标 | 1 |@@color:red;♥@@(3)|\n|~| 非延时 | 五谷丰登 | 3v3 | 2 |@@color:red;♥@@(3/4)|\n| Scroll | Undelayed | Bountiful Harvest | S | 2 |@@color:red;♥@@(3/4)|\n!游戏牌描述\n!!标准 & 国战\n出牌阶段，对所有角色使用。（指定目标后）你亮出牌堆顶的X张牌（X为目标数）。目标角色获得这些牌中的一张牌。\n!!3v3\n出牌阶段，对所有角色使用。（声明使用牌时）你选择此牌的结算顺序。（指定目标后）你亮出牌堆顶的X张牌（X为目标数）。目标角色获得这些牌中的一张牌。\n!!English\nPlay Phase\nTarget: All Heroes\nEffect: Reveal top X cards from the deck where X is the number of Heroes alive. Starting with the Hero who used this card, each Hero chooses and keeps a card in turn order from the revealed cards.",
+      "source": "index.html"
+    },
+    {
+      "title": "仁王盾",
+      "name": "仁王盾",
+      "nameEn": "Sage King Shield",
+      "names": [
+        "仁王盾"
+      ],
+      "category": "装备牌",
+      "categoryEn": "Equipment",
+      "subtype": "防具",
+      "subtypeEn": "Armor",
+      "packs": [
+        "EX",
+        "国标",
+        "3v3",
+        "1v1"
+      ],
+      "packNames": [
+        "EX",
+        "国战标准版",
+        "3v3",
+        "1v1"
+      ],
+      "packsEn": [
+        "EX"
+      ],
+      "countsByPack": {
+        "EX": 1,
+        "国标": 1,
+        "3v3": 1,
+        "1v1": 1
+      },
+      "countsByPackEn": {
+        "EX": 1
+      },
+      "mainCount": 1,
+      "attackRange": null,
+      "versions": [
+        {
+          "code": null,
+          "name": "仁王盾",
+          "category": "装备牌",
+          "subtype": "防具",
+          "pack": "EX",
+          "packName": "EX",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♣",
+              "ranks": [
+                "2"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♣(2)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "仁王盾",
+          "category": "装备牌",
+          "subtype": "防具",
+          "pack": "国标",
+          "packName": "国战标准版",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♣",
+              "ranks": [
+                "2"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♣(2)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "仁王盾",
+          "category": "装备牌",
+          "subtype": "防具",
+          "pack": "3v3",
+          "packName": "3v3",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♣",
+              "ranks": [
+                "2"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♣(2)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "仁王盾",
+          "category": "装备牌",
+          "subtype": "防具",
+          "pack": "1v1",
+          "packName": "1v1",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♣",
+              "ranks": [
+                "2"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♣(2)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "Sage King Shield",
+          "category": "Equipment",
+          "subtype": "Armor",
+          "pack": "EX",
+          "packName": "EX",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♣",
+              "ranks": [
+                "2"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♣(2)",
+          "lang": "en"
+        }
+      ],
+      "descriptions": {
+        "标准 & 国战 & 3v3 & 1v1": "锁定技。黑色【杀】对你无效。"
+      },
+      "english": "Passive Effect: Black colored suited \"Strike\" have no effect against you.",
+      "tags": [
+        "装备牌"
+      ],
+      "raw": "|!类别|!子类|!名称|!所属包|!小计|!花色|\n| 装备牌 | 武器 | 仁王盾 | EX | 1 |♣(2)|\n|~| 武器 | 仁王盾 | 国标 | 1 |♣(2)|\n|~| 武器 | 仁王盾 | 3v3 | 1 |♣(2)|\n|~| 武器 | 仁王盾 | 1v1 | 1 |♣(2)|\n| Equipment | Armor | Sage King Shield | EX | 1 |♣(2)|\n!游戏牌描述\n!!标准 & 国战 & 3v3 & 1v1\n''锁定技''。黑色【杀】对你无效。\n!!English\nPassive Effect: Black colored suited \"Strike\" have no effect against you.",
+      "source": "index.html",
+      "subtypeOriginal": "武器"
+    },
+    {
+      "title": "以逸待劳",
+      "name": "以逸待劳",
+      "nameEn": null,
+      "names": [
+        "以逸待劳"
+      ],
+      "category": "锦囊牌",
+      "categoryEn": null,
+      "subtype": "非延时",
+      "subtypeEn": null,
+      "packs": [
+        "国标"
+      ],
+      "packNames": [
+        "国战标准版"
+      ],
+      "packsEn": [],
+      "countsByPack": {
+        "国标": 2
+      },
+      "countsByPackEn": {},
+      "mainCount": 2,
+      "attackRange": null,
+      "versions": [
+        {
+          "code": null,
+          "name": "以逸待劳",
+          "category": "锦囊牌",
+          "subtype": "非延时",
+          "pack": "国标",
+          "packName": "国战标准版",
+          "count": 2,
+          "suitCount": 2,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♥",
+              "ranks": [
+                "J"
+              ],
+              "color": "红"
+            },
+            {
+              "suit": "♦",
+              "ranks": [
+                "4"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♥(J) ♦(4)",
+          "lang": "zh"
+        }
+      ],
+      "descriptions": {
+        "国战": "出牌阶段，对你和与你势力相同的所有其他角色使用。目标角色摸两张牌，若如此做，当此【以逸待劳】对所有目标的使用结算结束时，该角色弃置两张牌。"
+      },
+      "english": null,
+      "tags": [
+        "锦囊牌"
+      ],
+      "raw": "|!类别|!子类|!名称|!所属包|!小计|!花色|\n| 锦囊牌 | 非延时 | 以逸待劳 | 国标 | 2 |@@color:red;♥@@(J) @@color:red;♦@@(4)|\n!游戏牌描述\n!!国战\n出牌阶段，对你和与你势力相同的所有其他角色使用。目标角色摸两张牌，若如此做，当此【以逸待劳】对所有目标的使用结算结束时，该角色弃置两张牌。",
+      "source": "index.html"
+    },
+    {
+      "title": "借刀杀人",
+      "name": "借刀杀人",
+      "nameEn": "Borrowed Sword",
+      "names": [
+        "借刀杀人"
+      ],
+      "category": "锦囊牌",
+      "categoryEn": "Scroll",
+      "subtype": "非延时",
+      "subtypeEn": "Undelayed",
+      "packs": [
+        "标",
+        "国标",
+        "3v3"
+      ],
+      "packNames": [
+        "标准版",
+        "国战标准版",
+        "3v3"
+      ],
+      "packsEn": [
+        "S"
+      ],
+      "countsByPack": {
+        "标": 2,
+        "国标": 1,
+        "3v3": 2
+      },
+      "countsByPackEn": {
+        "S": 2
+      },
+      "mainCount": 2,
+      "attackRange": null,
+      "versions": [
+        {
+          "code": null,
+          "name": "借刀杀人",
+          "category": "锦囊牌",
+          "subtype": "非延时",
+          "pack": "标",
+          "packName": "标准版",
+          "count": 2,
+          "suitCount": 2,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♣",
+              "ranks": [
+                "Q",
+                "K"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♣(Q/K)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "借刀杀人",
+          "category": "锦囊牌",
+          "subtype": "非延时",
+          "pack": "国标",
+          "packName": "国战标准版",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♣",
+              "ranks": [
+                "Q"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♣(Q)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "借刀杀人",
+          "category": "锦囊牌",
+          "subtype": "非延时",
+          "pack": "3v3",
+          "packName": "3v3",
+          "count": 2,
+          "suitCount": 2,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♣",
+              "ranks": [
+                "Q",
+                "K"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♣(Q/K)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "Borrowed Sword",
+          "category": "Scroll",
+          "subtype": "Undelayed",
+          "pack": "S",
+          "packName": "英文版（Standard）",
+          "count": 2,
+          "suitCount": 2,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♣",
+              "ranks": [
+                "Q",
+                "K"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♣(Q/K)",
+          "lang": "en"
+        }
+      ],
+      "descriptions": {
+        "标准 & 国战 & 3v3": "出牌阶段，对装备区里有武器牌且其攻击范围内有是其使用【杀】的合法目标的一名其他角色使用。（声明使用牌时）你选择目标角色攻击范围内的是其使用【杀】的合法目标的一名角色。目标角色需对该角色使用【杀】，否则将装备区里的武器牌交给你。"
+      },
+      "english": "Play Phase\nTarget: Another Hero with an equipped weapon\nEffect: Order a Hero to use a \"Strike\" on another Hero within his/her weapon range, if not, you receive his/her weapon card.",
+      "tags": [
+        "锦囊牌"
+      ],
+      "raw": "|!类别|!子类|!名称|!所属包|!小计|!花色|\n| 锦囊牌 | 非延时 | 借刀杀人 | 标 | 2 |♣(Q/K)|\n|~| 非延时 | 借刀杀人 | 国标 | 1 |♣(Q)|\n|~| 非延时 | 借刀杀人 | 3v3 |  2 |♣(Q/K)|\n| Scroll | Undelayed | Borrowed Sword | S | 2 |♣(Q/K)|\n!游戏牌描述\n!!标准 & 国战 & 3v3\n出牌阶段，对装备区里有武器牌且其攻击范围内有是其使用【杀】的合法目标的一名其他角色使用。（声明使用牌时）你选择目标角色攻击范围内的是其使用【杀】的合法目标的一名角色。目标角色需对该角色使用【杀】，否则将装备区里的武器牌交给你。\n!!English\nPlay Phase\nTarget: Another Hero with an equipped weapon\nEffect: Order a Hero to use a \"Strike\" on another Hero within his/her weapon range, if not, you receive his/her weapon card.",
+      "source": "index.html"
+    },
+    {
+      "title": "八卦阵",
+      "name": "八卦阵",
+      "nameEn": "Eight Diagram Formation",
+      "names": [
+        "八卦阵"
+      ],
+      "category": "装备牌",
+      "categoryEn": "Equipment",
+      "subtype": "防具",
+      "subtypeEn": "Armor",
+      "packs": [
+        "标",
+        "国标",
+        "3v3",
+        "1v1"
+      ],
+      "packNames": [
+        "标准版",
+        "国战标准版",
+        "3v3",
+        "1v1"
+      ],
+      "packsEn": [
+        "S"
+      ],
+      "countsByPack": {
+        "标": 2,
+        "国标": 1,
+        "3v3": 2,
+        "1v1": 1
+      },
+      "countsByPackEn": {
+        "S": 2
+      },
+      "mainCount": 2,
+      "attackRange": null,
+      "versions": [
+        {
+          "code": null,
+          "name": "八卦阵",
+          "category": "装备牌",
+          "subtype": "防具",
+          "pack": "标",
+          "packName": "标准版",
+          "count": 2,
+          "suitCount": 2,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "2"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♣",
+              "ranks": [
+                "2"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(2) ♣(2)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "八卦阵",
+          "category": "装备牌",
+          "subtype": "防具",
+          "pack": "国标",
+          "packName": "国战标准版",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "2"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(2)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "八卦阵",
+          "category": "装备牌",
+          "subtype": "防具",
+          "pack": "3v3",
+          "packName": "3v3",
+          "count": 2,
+          "suitCount": 2,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "2"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♣",
+              "ranks": [
+                "2"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(2) ♣(2)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "八卦阵",
+          "category": "装备牌",
+          "subtype": "防具",
+          "pack": "1v1",
+          "packName": "1v1",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "2"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(2)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "Eight Diagram Formation",
+          "category": "Equipment",
+          "subtype": "Armor",
+          "pack": "S",
+          "packName": "英文版（Standard）",
+          "count": 2,
+          "suitCount": 2,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "2"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♣",
+              "ranks": [
+                "2"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(2) ♣(2)",
+          "lang": "en"
+        }
+      ],
+      "descriptions": {
+        "标准 & 国战 & 3v3 & 1v1": "每当你需要使用或打出【闪】时，你可以进行判定，若结果为红色，你视为使用或打出【闪】。\n◆在角色发动【八卦阵】进行判定的判定结算中，其不能移动此装备牌。\n例如：张角-田丰发动【八卦阵】，在判定牌生效前不可以发动【鬼道】打出装备区里的【八卦阵】替换之；其他角色发动【八卦阵】，在判定牌生效前，张角-田丰打出最后一张手牌发动【鬼道】，然后发动【死谏】可以弃置该角色装备区里的【八卦阵】。"
+      },
+      "english": "Effect: Anytime you need to play a \"Dodge\", you may reveal a judgment; if the judgment is a red color suit then, it is treated as a \"Dodge\".",
+      "tags": [
+        "装备牌"
+      ],
+      "raw": "|!类别|!子类|!名称|!所属包|!小计|!花色|\n| 装备牌 | 武器 | 八卦阵 | 标 | 2 |♠(2) ♣(2)|\n|~| 武器 | 八卦阵 | 国标 | 1 |♠(2)|\n|~| 武器 | 八卦阵 | 3v3 | 2 |♠(2) ♣(2)|\n|~| 武器 | 八卦阵 | 1v1 | 1 |♠(2)|\n| Equipment | Armor | Eight Diagram Formation | S | 2 |♠(2) ♣(2)|\n!游戏牌描述\n!!标准 & 国战 & 3v3 & 1v1\n每当你需要使用或打出【闪】时，你可以进行判定，若结果为红色，你视为使用或打出【闪】。\n>◆在角色发动【八卦阵】进行判定的判定结算中，其不能移动此装备牌。\n>\n>例如：张角-田丰发动【八卦阵】，在判定牌生效前不可以发动【鬼道】打出装备区里的【八卦阵】替换之；其他角色发动【八卦阵】，在判定牌生效前，张角-田丰打出最后一张手牌发动【鬼道】，然后发动【死谏】可以弃置该角色装备区里的【八卦阵】。\n!!English\nEffect: Anytime you need to play a \"Dodge\", you may reveal a judgment; if the judgment is a red color suit then, it is treated as a \"Dodge\".",
+      "source": "index.html",
+      "subtypeOriginal": "武器"
+    },
+    {
+      "title": "兵粮寸断",
+      "name": "兵粮寸断",
+      "nameEn": "Supply Depletion",
+      "names": [
+        "兵粮寸断"
+      ],
+      "category": "锦囊牌",
+      "categoryEn": "Scroll",
+      "subtype": "延时",
+      "subtypeEn": "Delayed",
+      "packs": [
+        "军",
+        "国标",
+        "3v3",
+        "1v1"
+      ],
+      "packNames": [
+        "军争篇",
+        "国战标准版",
+        "3v3",
+        "1v1"
+      ],
+      "packsEn": [
+        "3v3"
+      ],
+      "countsByPack": {
+        "军": 2,
+        "国标": 2,
+        "3v3": 2,
+        "1v1": 1
+      },
+      "countsByPackEn": {
+        "3v3": 2
+      },
+      "mainCount": 2,
+      "attackRange": null,
+      "versions": [
+        {
+          "code": null,
+          "name": "兵粮寸断",
+          "category": "锦囊牌",
+          "subtype": "延时",
+          "pack": "军",
+          "packName": "军争篇",
+          "count": 2,
+          "suitCount": 2,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "10"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♣",
+              "ranks": [
+                "4"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(10) ♣(4)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "兵粮寸断",
+          "category": "锦囊牌",
+          "subtype": "延时",
+          "pack": "国标",
+          "packName": "国战标准版",
+          "count": 2,
+          "suitCount": 2,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "10"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♣",
+              "ranks": [
+                "10"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠((10) ♣(10)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "兵粮寸断",
+          "category": "锦囊牌",
+          "subtype": "延时",
+          "pack": "3v3",
+          "packName": "3v3",
+          "count": 2,
+          "suitCount": 2,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "A"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♣",
+              "ranks": [
+                "Q"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(A) ♣(Q)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "兵粮寸断",
+          "category": "锦囊牌",
+          "subtype": "延时",
+          "pack": "1v1",
+          "packName": "1v1",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♣",
+              "ranks": [
+                "Q"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♣(Q)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "Supply Depletion",
+          "category": "Scroll",
+          "subtype": "Delayed",
+          "pack": "3v3",
+          "packName": "3v3",
+          "count": 2,
+          "suitCount": 2,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "A"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♣",
+              "ranks": [
+                "Q"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(A) ♣(Q)",
+          "lang": "en"
+        }
+      ],
+      "descriptions": {
+        "标准 & 国战 & 3v3": "出牌阶段，对距离为1的一名角色使用。目标角色进行判定，若结果不为梅花，该角色跳过摸牌阶段。",
+        "1v1": "出牌阶段，对对手使用。目标角色进行判定，若结果不为梅花，该角色跳过摸牌阶段。"
+      },
+      "english": "Target: Another Hero\nEffect: During target's judgment phase, reveal the top card of the deck as a judgment. If the suit is not a ♣, target Hero skips his/her draw phase.",
+      "tags": [
+        "锦囊牌"
+      ],
+      "raw": "|!类别|!子类|!名称|!所属包|!小计|!花色|\n| 锦囊牌 | 延时 | 兵粮寸断 | 军 | 2 |♠(10) ♣(4)|\n|~| 延时 | 兵粮寸断 | 国标 | 2 |♠((10) ♣(10)|\n|~| 延时 | 兵粮寸断 | 3v3 | 2 |♠(A) ♣(Q)|\n|~| 延时 | 兵粮寸断 | 1v1 | 1 |♣(Q)|\n| Scroll | Delayed | Supply Depletion | 3v3 | 2 |♠(A) ♣(Q)|\n!游戏牌描述\n!!标准 & 国战 & 3v3\n出牌阶段，对距离为1的一名角色使用。目标角色进行判定，若结果不为梅花，该角色跳过摸牌阶段。\n!!1v1\n出牌阶段，对对手使用。目标角色进行判定，若结果不为梅花，该角色跳过摸牌阶段。\n!!English\nTarget: Another Hero\nEffect: During target's judgment phase, reveal the top card of the deck as a judgment. If the suit is not a ♣, target Hero skips his/her draw phase.",
+      "source": "index.html"
+    },
+    {
+      "title": "决斗",
+      "name": "决斗",
+      "nameEn": "Duel",
+      "names": [
+        "决斗"
+      ],
+      "category": "锦囊牌",
+      "categoryEn": "Scroll",
+      "subtype": "非延时",
+      "subtypeEn": "Undelayed",
+      "packs": [
+        "标",
+        "国标",
+        "3v3",
+        "1v1"
+      ],
+      "packNames": [
+        "标准版",
+        "国战标准版",
+        "3v3",
+        "1v1"
+      ],
+      "packsEn": [
+        "S"
+      ],
+      "countsByPack": {
+        "标": 3,
+        "国标": 2,
+        "3v3": 3,
+        "1v1": 2
+      },
+      "countsByPackEn": {
+        "S": 3
+      },
+      "mainCount": 3,
+      "attackRange": null,
+      "versions": [
+        {
+          "code": null,
+          "name": "决斗",
+          "category": "锦囊牌",
+          "subtype": "非延时",
+          "pack": "标",
+          "packName": "标准版",
+          "count": 3,
+          "suitCount": 3,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "A"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♣",
+              "ranks": [
+                "A"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♦",
+              "ranks": [
+                "A"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♠(A) ♣(A) ♦(A)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "决斗",
+          "category": "锦囊牌",
+          "subtype": "非延时",
+          "pack": "国标",
+          "packName": "国战标准版",
+          "count": 2,
+          "suitCount": 2,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "A"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♣",
+              "ranks": [
+                "A"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(A) ♣(A)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "决斗",
+          "category": "锦囊牌",
+          "subtype": "非延时",
+          "pack": "3v3",
+          "packName": "3v3",
+          "count": 3,
+          "suitCount": 3,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "A"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♣",
+              "ranks": [
+                "A"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♦",
+              "ranks": [
+                "A"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♠(A) ♣(A) ♦(A)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "决斗",
+          "category": "锦囊牌",
+          "subtype": "非延时",
+          "pack": "1v1",
+          "packName": "1v1",
+          "count": 2,
+          "suitCount": 2,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "A"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♣",
+              "ranks": [
+                "A"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(A) ♣(A)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "Duel",
+          "category": "Scroll",
+          "subtype": "Undelayed",
+          "pack": "S",
+          "packName": "英文版（Standard）",
+          "count": 3,
+          "suitCount": 3,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "A"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♣",
+              "ranks": [
+                "A"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♦",
+              "ranks": [
+                "A"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♠(A) ♣(A) ♦(A)",
+          "lang": "en"
+        }
+      ],
+      "descriptions": {
+        "标准 & 国战 & 3v3": "出牌阶段，对一名其他角色使用。由目标角色开始，其与你轮流打出【杀】，直到其中的一名角色未打出【杀】，未打出【杀】的角色受到另一名角色造成的1点伤害。",
+        "1v1": "出牌阶段，对对手使用。由目标角色开始，其与你轮流打出【杀】，直到其中的一名角色未打出【杀】，未打出【杀】的角色受到另一名角色造成的1点伤害。"
+      },
+      "english": "Play Phase\nTarget: Another Hero\nEffect: Target Hero must play a \"Strike\". If he/she does, then you must use a \"Strike\". Continue until a Hero does not use a \"Strike\". That Hero then takes 1 damage.",
+      "tags": [
+        "锦囊牌"
+      ],
+      "raw": "|!类别|!子类|!名称|!所属包|!小计|!花色|\n| 锦囊牌 | 非延时 | 决斗 | 标 | 3 |♠(A) ♣(A) @@color:red;♦@@(A)|\n|~| 非延时 | 决斗 | 国标 | 2 |♠(A) ♣(A)|\n|~| 非延时 | 决斗 | 3v3 | 3 |♠(A) ♣(A) @@color:red;♦@@(A)|\n|~| 非延时 | 决斗 | 1v1 | 2 |♠(A) ♣(A)|\n| Scroll | Undelayed | Duel | S | 3 |♠(A) ♣(A) @@color:red;♦@@(A)|\n!游戏牌描述\n!!标准 & 国战 & 3v3\n出牌阶段，对一名其他角色使用。由目标角色开始，其与你轮流打出【杀】，直到其中的一名角色未打出【杀】，未打出【杀】的角色受到另一名角色造成的1点伤害。\n!!1v1\n出牌阶段，对对手使用。由目标角色开始，其与你轮流打出【杀】，直到其中的一名角色未打出【杀】，未打出【杀】的角色受到另一名角色造成的1点伤害。\n!!English\nPlay Phase\nTarget: Another Hero\nEffect: Target Hero must play a \"Strike\". If he/she does, then you must use a \"Strike\". Continue until a Hero does not use a \"Strike\". That Hero then takes 1 damage.",
+      "source": "index.html"
+    },
+    {
+      "title": "南蛮入侵",
+      "name": "南蛮入侵",
+      "nameEn": "Barbarian Invasion",
+      "names": [
+        "南蛮入侵"
+      ],
+      "category": "锦囊牌",
+      "categoryEn": "Scroll",
+      "subtype": "非延时",
+      "subtypeEn": "Undelayed",
+      "packs": [
+        "标",
+        "国标",
+        "3v3",
+        "1v1"
+      ],
+      "packNames": [
+        "标准版",
+        "国战标准版",
+        "3v3",
+        "1v1"
+      ],
+      "packsEn": [
+        "S"
+      ],
+      "countsByPack": {
+        "标": 3,
+        "国标": 2,
+        "3v3": 3,
+        "1v1": 1
+      },
+      "countsByPackEn": {
+        "S": 3
+      },
+      "mainCount": 3,
+      "attackRange": null,
+      "versions": [
+        {
+          "code": null,
+          "name": "南蛮入侵",
+          "category": "锦囊牌",
+          "subtype": "非延时",
+          "pack": "标",
+          "packName": "标准版",
+          "count": 3,
+          "suitCount": 3,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "7",
+                "K"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♣",
+              "ranks": [
+                "7"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(7/K) ♣(7)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "南蛮入侵",
+          "category": "锦囊牌",
+          "subtype": "非延时",
+          "pack": "国标",
+          "packName": "国战标准版",
+          "count": 2,
+          "suitCount": 2,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "K"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♣",
+              "ranks": [
+                "7"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(K) ♣(7)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "南蛮入侵",
+          "category": "锦囊牌",
+          "subtype": "非延时",
+          "pack": "3v3",
+          "packName": "3v3",
+          "count": 3,
+          "suitCount": 3,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "7",
+                "K"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♣",
+              "ranks": [
+                "7"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(7/K) ♣(7)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "南蛮入侵",
+          "category": "锦囊牌",
+          "subtype": "非延时",
+          "pack": "1v1",
+          "packName": "1v1",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "K"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(K)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "Barbarian Invasion",
+          "category": "Scroll",
+          "subtype": "Undelayed",
+          "pack": "S",
+          "packName": "英文版（Standard）",
+          "count": 3,
+          "suitCount": 3,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "7",
+                "K"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♣",
+              "ranks": [
+                "7"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(7/K) ♣(7)",
+          "lang": "en"
+        }
+      ],
+      "descriptions": {
+        "标准 & 国战": "出牌阶段，对所有其他角色使用。目标角色需打出【杀】，否则受到你造成的1点伤害。",
+        "3v3": "出牌阶段，对所有其他角色使用。（声明使用牌时）你选择此牌的结算顺序。目标角色需打出【杀】，否则受到你造成的1点伤害。",
+        "1v1": "出牌阶段，对对手使用。目标角色需打出【杀】，否则受到你造成的1点伤害。"
+      },
+      "english": "Play Phase\nTarget: All Other Heroes\nEffect: All other Heroes in turn order must play a \"Strike\" or take 1 damage.",
+      "tags": [
+        "锦囊牌"
+      ],
+      "raw": "|!类别|!子类|!名称|!所属包|!小计|!花色|\n| 锦囊牌 | 非延时 | 南蛮入侵 | 标 | 3 |♠(7/K) ♣(7)|\n|~| 非延时 | 南蛮入侵 | 国标 | 2 |♠(K) ♣(7)|\n|~| 非延时 | 南蛮入侵 | 3v3 | 3 |♠(7/K) ♣(7)|\n|~| 非延时 | 南蛮入侵 | 1v1 | 1 |♠(K)|\n| Scroll | Undelayed | Barbarian Invasion | S | 3 |♠(7/K) ♣(7)|\n!游戏牌描述\n!!标准 & 国战\n出牌阶段，对所有其他角色使用。目标角色需打出【杀】，否则受到你造成的1点伤害。\n!!3v3\n出牌阶段，对所有其他角色使用。（声明使用牌时）你选择此牌的结算顺序。目标角色需打出【杀】，否则受到你造成的1点伤害。\n!!1v1\n出牌阶段，对对手使用。目标角色需打出【杀】，否则受到你造成的1点伤害。\n!!English\nPlay Phase\nTarget: All Other Heroes\nEffect: All other Heroes in turn order must play a \"Strike\" or take 1 damage.",
+      "source": "index.html"
+    },
+    {
+      "title": "古锭刀",
+      "name": "古锭刀",
+      "nameEn": null,
+      "names": [
+        "古锭刀"
+      ],
+      "category": "装备牌",
+      "categoryEn": null,
+      "subtype": "武器",
+      "subtypeEn": null,
+      "packs": [
+        "军"
+      ],
+      "packNames": [
+        "军争篇"
+      ],
+      "packsEn": [],
+      "countsByPack": {
+        "军": 1
+      },
+      "countsByPackEn": {},
+      "mainCount": 1,
+      "attackRange": 2,
+      "versions": [
+        {
+          "code": null,
+          "name": "古锭刀",
+          "category": "装备牌",
+          "subtype": "武器",
+          "pack": "军",
+          "packName": "军争篇",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "A"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(A)",
+          "lang": "zh"
+        }
+      ],
+      "descriptions": {
+        "标准": "锁定技。每当你使用【杀】对目标角色造成伤害时，若该角色没有手牌，你令此伤害+1。\n（攻击范围：2）"
+      },
+      "english": null,
+      "tags": [
+        "装备牌"
+      ],
+      "raw": "|!类别|!子类|!名称|!所属包|!小计|!花色|\n| 装备牌 | 武器 | 古锭刀 | 军 | 1 |♠(A)|\n!游戏牌描述\n!!标准\n''锁定技''。每当你使用【杀】对目标角色造成伤害时，若该角色没有手牌，你令此伤害+1。\n（攻击范围：2）",
+      "source": "index.html"
+    },
+    {
+      "title": "吴六剑",
+      "name": "吴六剑",
+      "nameEn": null,
+      "names": [
+        "吴六剑"
+      ],
+      "category": "装备牌",
+      "categoryEn": null,
+      "subtype": "武器",
+      "subtypeEn": null,
+      "packs": [
+        "国标"
+      ],
+      "packNames": [
+        "国战标准版"
+      ],
+      "packsEn": [],
+      "countsByPack": {
+        "国标": 1
+      },
+      "countsByPackEn": {},
+      "mainCount": 1,
+      "attackRange": 2,
+      "versions": [
+        {
+          "code": null,
+          "name": "吴六剑",
+          "category": "装备牌",
+          "subtype": "武器",
+          "pack": "国标",
+          "packName": "国战标准版",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♦",
+              "ranks": [
+                "6"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♦(6)",
+          "lang": "zh"
+        }
+      ],
+      "descriptions": {
+        "国战": "锁定技。与你势力相同的其他角色的攻击范围+1。\n（攻击范围：2）"
+      },
+      "english": null,
+      "tags": [
+        "装备牌"
+      ],
+      "raw": "|!类别|!子类|!名称|!所属包|!小计|!花色|\n| 装备牌 | 武器 | 吴六剑 | 国标 | 1 |@@color:red;♦@@(6)|\n!游戏牌描述\n!!国战\n''锁定技''。与你势力相同的其他角色的攻击范围+1。\n（攻击范围：2）",
+      "source": "index.html"
+    },
+    {
+      "title": "太平要术",
+      "name": "太平要术",
+      "nameEn": null,
+      "names": [
+        "太平要术"
+      ],
+      "category": "装备牌",
+      "categoryEn": null,
+      "subtype": "防具",
+      "subtypeEn": null,
+      "packs": [
+        "国势"
+      ],
+      "packNames": [
+        "国战势包"
+      ],
+      "packsEn": [],
+      "countsByPack": {
+        "国势": 1
+      },
+      "countsByPackEn": {},
+      "mainCount": 1,
+      "attackRange": null,
+      "versions": [
+        {
+          "code": null,
+          "name": "太平要术",
+          "category": "装备牌",
+          "subtype": "防具",
+          "pack": "国势",
+          "packName": "国战势包",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♥",
+              "ranks": [
+                "3"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♥(3)",
+          "lang": "zh"
+        }
+      ],
+      "descriptions": {
+        "国战": "锁定技。每当你受到属性伤害时，你防止此伤害；与你势力相同的角色的手牌上限+X（X为与你势力相同的角色的数量）；每当你失去装备区里的【太平要术】后，你失去1点体力，然后摸两张牌。"
+      },
+      "english": null,
+      "tags": [
+        "装备牌"
+      ],
+      "raw": "|!类别|!子类|!名称|!所属包|!小计|!花色|\n| 装备牌 | 防具 | 太平要术 | 国势 | 1 |@@color:red;♥@@(3)|\n!游戏牌描述\n!!国战\n''锁定技''。每当你受到属性伤害时，你防止此伤害；与你势力相同的角色的手牌上限+X（X为与你势力相同的角色的数量）；每当你失去装备区里的【太平要术】后，你失去1点体力，然后摸两张牌。",
+      "source": "index.html"
+    },
+    {
+      "title": "寒冰剑",
+      "name": "寒冰剑",
+      "nameEn": "Frost Sword",
+      "names": [
+        "寒冰剑"
+      ],
+      "category": "装备牌",
+      "categoryEn": "Equipment",
+      "subtype": "武器",
+      "subtypeEn": "Weapon",
+      "packs": [
+        "EX",
+        "国标",
+        "3v3",
+        "1v1"
+      ],
+      "packNames": [
+        "EX",
+        "国战标准版",
+        "3v3",
+        "1v1"
+      ],
+      "packsEn": [
+        "EX"
+      ],
+      "countsByPack": {
+        "EX": 1,
+        "国标": 1,
+        "3v3": 1,
+        "1v1": 1
+      },
+      "countsByPackEn": {
+        "EX": 1
+      },
+      "mainCount": 1,
+      "attackRange": 2,
+      "versions": [
+        {
+          "code": null,
+          "name": "寒冰剑",
+          "category": "装备牌",
+          "subtype": "武器",
+          "pack": "EX",
+          "packName": "EX",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "2"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(2)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "寒冰剑",
+          "category": "装备牌",
+          "subtype": "武器",
+          "pack": "国标",
+          "packName": "国战标准版",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "2"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(2)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "寒冰剑",
+          "category": "装备牌",
+          "subtype": "武器",
+          "pack": "3v3",
+          "packName": "3v3",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "2"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(2)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "寒冰剑",
+          "category": "装备牌",
+          "subtype": "武器",
+          "pack": "1v1",
+          "packName": "1v1",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "9"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(9)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "Frost Sword",
+          "category": "Equipment",
+          "subtype": "Weapon",
+          "pack": "EX",
+          "packName": "EX",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "2"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(2)",
+          "lang": "en"
+        }
+      ],
+      "descriptions": {
+        "标准 & 国战 & 3v3": "每当你使用【杀】对目标角色造成伤害时，若该角色有牌，你可以防止此伤害，依次弃置其两张牌。\n（攻击范围：2）",
+        "1v1": "每当你使用【杀】对对手造成伤害时，若其有牌，你可以防止此伤害，依次弃置其两张牌。\n（攻击范围：2）"
+      },
+      "english": "When your \"Strike\" damages a Hero, you may prevent that damage by discarding any two cards from target's hand or equipment field (discarding one card at a time).\n(Attack Range: 2)",
+      "tags": [
+        "装备牌"
+      ],
+      "raw": "|!类别|!子类|!名称|!所属包|!小计|!花色|\n| 装备牌 | 武器 | 寒冰剑 | EX | 1 |♠(2)|\n|~| 武器 | 寒冰剑 | 国标 | 1 |♠(2)|\n|~| 武器 | 寒冰剑 | 3v3 | 1 |♠(2)|\n|~| 武器 | 寒冰剑 | 1v1 | 1 |♠(9)|\n| Equipment | Weapon | Frost Sword | EX | 1 |♠(2)|\n!游戏牌描述\n!!标准 & 国战 & 3v3\n每当你使用【杀】对目标角色造成伤害时，若该角色有牌，你可以防止此伤害，依次弃置其两张牌。\n（攻击范围：2）\n!!1v1\n每当你使用【杀】对对手造成伤害时，若其有牌，你可以防止此伤害，依次弃置其两张牌。\n（攻击范围：2）\n!!English\nWhen your \"Strike\" damages a Hero, you may prevent that damage by discarding any two cards from target's hand or equipment field (discarding one card at a time).\n(Attack Range: 2)",
+      "source": "index.html"
+    },
+    {
+      "title": "方天画戟",
+      "name": "方天画戟",
+      "nameEn": "Heavenly Double Halberd",
+      "names": [
+        "方天画戟"
+      ],
+      "category": "装备牌",
+      "categoryEn": "Equipment",
+      "subtype": "武器",
+      "subtypeEn": "Weapon",
+      "packs": [
+        "标",
+        "3v3"
+      ],
+      "packNames": [
+        "标准版",
+        "3v3"
+      ],
+      "packsEn": [
+        "S"
+      ],
+      "countsByPack": {
+        "标": 1,
+        "3v3": 1
+      },
+      "countsByPackEn": {
+        "S": 1
+      },
+      "mainCount": 1,
+      "attackRange": 4,
+      "versions": [
+        {
+          "code": null,
+          "name": "方天画戟",
+          "category": "装备牌",
+          "subtype": "武器",
+          "pack": "标",
+          "packName": "标准版",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♦",
+              "ranks": [
+                "Q"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♦(Q)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "方天画戟",
+          "category": "装备牌",
+          "subtype": "武器",
+          "pack": "3v3",
+          "packName": "3v3",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♦",
+              "ranks": [
+                "Q"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♦(Q)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "Heavenly Double Halberd",
+          "category": "Equipment",
+          "subtype": "Weapon",
+          "pack": "S",
+          "packName": "英文版（Standard）",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♦",
+              "ranks": [
+                "Q"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♦(Q)",
+          "lang": "en"
+        }
+      ],
+      "descriptions": {
+        "标准 & 3v3": "🔓锁定技。若你使用的【杀】的实体牌是你的所有手牌，你使用此【杀】选择目标的个数上限+2。\n（攻击范围：4）"
+      },
+      "english": "If you use a \"Strike\" as your last hand card, you may attack one or two more additional targets of your choice. Hero(es) respond to the \"Strike\" in turn order.\n(Attack Range: 4)",
+      "tags": [
+        "装备牌"
+      ],
+      "raw": "|!类别|!子类|!名称|!所属包|!小计|!花色|\n| 装备牌 | 武器 | 方天画戟 | 标 | 1 |@@color:red;♦@@(Q)|\n|~| 武器 | 方天画戟 | 3v3 | 1 |@@color:red;♦@@(Q)|\n| Equipment | Weapon | Heavenly Double Halberd | S | 1 |@@color:red;♦@@(Q)|\n!游戏牌描述\n!!标准 & 3v3\n🔓''锁定技''。若你使用的【杀】的实体牌是你的所有手牌，你使用此【杀】选择目标的个数上限+2。\n（攻击范围：4）\n!!English\nIf you use a \"Strike\" as your last hand card, you may attack one or two more additional targets of your choice. Hero(es) respond to the \"Strike\" in turn order.\n(Attack Range: 4)",
+      "source": "index.html"
+    },
+    {
+      "title": "无中生有",
+      "name": "无中生有",
+      "nameEn": "Something for Nothing",
+      "names": [
+        "无中生有"
+      ],
+      "category": "锦囊牌",
+      "categoryEn": "Scroll",
+      "subtype": "非延时",
+      "subtypeEn": "Undelayed",
+      "packs": [
+        "标",
+        "国标",
+        "3v3",
+        "1v1"
+      ],
+      "packNames": [
+        "标准版",
+        "国战标准版",
+        "3v3",
+        "1v1"
+      ],
+      "packsEn": [
+        "S",
+        "3v3"
+      ],
+      "countsByPack": {
+        "标": 4,
+        "国标": 2,
+        "3v3": 4,
+        "1v1": 2
+      },
+      "countsByPackEn": {
+        "S": 4,
+        "3v3": 4
+      },
+      "mainCount": 4,
+      "attackRange": null,
+      "versions": [
+        {
+          "code": null,
+          "name": "无中生有",
+          "category": "锦囊牌",
+          "subtype": "非延时",
+          "pack": "标",
+          "packName": "标准版",
+          "count": 4,
+          "suitCount": 4,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♥",
+              "ranks": [
+                "7",
+                "8",
+                "9",
+                "J"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♥(7/8/9/J)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "无中生有",
+          "category": "锦囊牌",
+          "subtype": "非延时",
+          "pack": "国标",
+          "packName": "国战标准版",
+          "count": 2,
+          "suitCount": 2,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♥",
+              "ranks": [
+                "7",
+                "8"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♥(7/8)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "无中生有",
+          "category": "锦囊牌",
+          "subtype": "非延时",
+          "pack": "3v3",
+          "packName": "3v3",
+          "count": 4,
+          "suitCount": 4,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♥",
+              "ranks": [
+                "7",
+                "8",
+                "9",
+                "J"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♥(7/8/9/J)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "无中生有",
+          "category": "锦囊牌",
+          "subtype": "非延时",
+          "pack": "1v1",
+          "packName": "1v1",
+          "count": 2,
+          "suitCount": 2,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♥",
+              "ranks": [
+                "7",
+                "8"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♥(7/8)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "Something for Nothing",
+          "category": "Scroll",
+          "subtype": "Undelayed",
+          "pack": "S",
+          "packName": "英文版（Standard）",
+          "count": 4,
+          "suitCount": 4,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♥",
+              "ranks": [
+                "7",
+                "8",
+                "9",
+                "J"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♥(7/8/9/J)",
+          "lang": "en"
+        },
+        {
+          "code": null,
+          "name": "Sleight of Hand",
+          "category": "Scroll",
+          "subtype": "Undelayed",
+          "pack": "3v3",
+          "packName": "3v3",
+          "count": 4,
+          "suitCount": 4,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♥",
+              "ranks": [
+                "7",
+                "8",
+                "9",
+                "J"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♥(7/8/9/J)",
+          "lang": "en"
+        }
+      ],
+      "descriptions": {
+        "标准 & 国战 & 1v1": "出牌阶段，对你使用。目标角色摸两张牌。",
+        "3v3": "出牌阶段，对你使用。若对方角色不多于己方，目标角色摸两张牌，否则目标角色摸三张牌。"
+      },
+      "english": "### Standard (Something for Nothing)\nPlay Phase\nTarget: Yourself\nEffect: Draw two cards\n### 3v3 (Sleight of Hand)\nTarget: Yourself\nEffect: Draw two cards; draw three cards if your team has less team members alive.",
+      "tags": [
+        "锦囊牌"
+      ],
+      "raw": "|!类别|!子类|!名称|!所属包|!小计|!花色|\n| 锦囊牌 | 非延时 | 无中生有 | 标 | 4 |@@color:red;♥@@(7/8/9/J)|\n|~| 非延时 | 无中生有 | 国标 | 2 |@@color:red;♥@@(7/8)|\n|~| 非延时 | 无中生有 | 3v3 | 4 |@@color:red;♥@@(7/8/9/J)|\n|~| 非延时 | 无中生有 | 1v1 | 2 |@@color:red;♥@@(7/8)|\n| Scroll | Undelayed | Something for Nothing | S | 4 |@@color:red;♥@@(7/8/9/J)|\n|~| Undelayed | Sleight of Hand | 3v3 | 4 |@@color:red;♥@@(7/8/9/J)|\n!游戏牌描述\n!!标准 & 国战  & 1v1\n出牌阶段，对你使用。目标角色摸两张牌。\n!!3v3\n出牌阶段，对你使用。若对方角色不多于己方，目标角色摸两张牌，否则目标角色摸三张牌。\n!!English\n!!!Standard (Something for Nothing)\nPlay Phase\nTarget: Yourself\nEffect: Draw two cards\n!!!3v3 (Sleight of Hand)\nTarget: Yourself\nEffect: Draw two cards; draw three cards if your team has less team members alive.",
+      "source": "index.html"
+    },
+    {
+      "title": "无懈可击",
+      "name": "无懈可击",
+      "nameEn": "Ward",
+      "names": [
+        "无懈可击",
+        "无懈可击·国"
+      ],
+      "category": "锦囊牌",
+      "categoryEn": "Scroll",
+      "subtype": "非延时",
+      "subtypeEn": "Undelayed",
+      "packs": [
+        "标",
+        "EX",
+        "军",
+        "国标",
+        "3v3",
+        "1v1"
+      ],
+      "packNames": [
+        "标准版",
+        "EX",
+        "军争篇",
+        "国战标准版",
+        "3v3",
+        "1v1"
+      ],
+      "packsEn": [
+        "S",
+        "EX",
+        "3v3"
+      ],
+      "countsByPack": {
+        "标": 3,
+        "EX": 1,
+        "军": 3,
+        "国标": 4,
+        "3v3": 4,
+        "1v1": 2
+      },
+      "countsByPackEn": {
+        "S": 3,
+        "EX": 1,
+        "3v3": 2
+      },
+      "mainCount": 3,
+      "attackRange": null,
+      "versions": [
+        {
+          "code": null,
+          "name": "无懈可击",
+          "category": "锦囊牌",
+          "subtype": "非延时",
+          "pack": "标",
+          "packName": "标准版",
+          "count": 3,
+          "suitCount": 3,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "J"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♣",
+              "ranks": [
+                "Q",
+                "K"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(J) ♣(Q/K)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "无懈可击",
+          "category": "锦囊牌",
+          "subtype": "非延时",
+          "pack": "EX",
+          "packName": "EX",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♦",
+              "ranks": [
+                "Q"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♦(Q)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "无懈可击",
+          "category": "锦囊牌",
+          "subtype": "非延时",
+          "pack": "军",
+          "packName": "军争篇",
+          "count": 3,
+          "suitCount": 3,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "K"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♥",
+              "ranks": [
+                "A",
+                "K"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♠(K) ♥(A/K)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "无懈可击",
+          "category": "锦囊牌",
+          "subtype": "非延时",
+          "pack": "国标",
+          "packName": "国战标准版",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "J"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(J)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "无懈可击·国",
+          "category": "锦囊牌",
+          "subtype": "非延时",
+          "pack": "国标",
+          "packName": "国战标准版",
+          "count": 3,
+          "suitCount": 2,
+          "countMatchesSuits": false,
+          "cards": [
+            {
+              "suit": "♣",
+              "ranks": [
+                "K"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♦",
+              "ranks": [
+                "Q"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♣(K) ♦(Q)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "无懈可击",
+          "category": "锦囊牌",
+          "subtype": "非延时",
+          "pack": "3v3",
+          "packName": "3v3",
+          "count": 4,
+          "suitCount": 4,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "J"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♥",
+              "ranks": [
+                "Q"
+              ],
+              "color": "红"
+            },
+            {
+              "suit": "♣",
+              "ranks": [
+                "K"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♦",
+              "ranks": [
+                "Q"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♠(J) ♥(Q) ♣(K) ♦(Q)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "无懈可击",
+          "category": "锦囊牌",
+          "subtype": "非延时",
+          "pack": "1v1",
+          "packName": "1v1",
+          "count": 2,
+          "suitCount": 2,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♥",
+              "ranks": [
+                "K"
+              ],
+              "color": "红"
+            },
+            {
+              "suit": "♣",
+              "ranks": [
+                "K"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♥(K) ♣(K)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "Ward",
+          "category": "Scroll",
+          "subtype": "Undelayed",
+          "pack": "S",
+          "packName": "英文版（Standard）",
+          "count": 3,
+          "suitCount": 3,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "J"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♣",
+              "ranks": [
+                "Q",
+                "K"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(J) ♣(Q/K)",
+          "lang": "en"
+        },
+        {
+          "code": null,
+          "name": "Ward",
+          "category": "Scroll",
+          "subtype": "Undelayed",
+          "pack": "EX",
+          "packName": "EX",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♦",
+              "ranks": [
+                "Q"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♦(Q)",
+          "lang": "en"
+        },
+        {
+          "code": null,
+          "name": "Ward",
+          "category": "Scroll",
+          "subtype": "Undelayed",
+          "pack": "3v3",
+          "packName": "3v3",
+          "count": 2,
+          "suitCount": 2,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♥",
+              "ranks": [
+                "Q"
+              ],
+              "color": "红"
+            },
+            {
+              "suit": "♣",
+              "ranks": [
+                "Q"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♥(Q) ♣(Q)",
+          "lang": "en"
+        }
+      ],
+      "descriptions": {
+        "标准 & 国战 & 3v3": "每当锦囊牌对其一个目标生效前，对此锦囊牌使用。抵消此牌。",
+        "国战": "①每当锦囊牌对其一个目标生效前，对此锦囊牌使用。抵消此牌。\n②每当锦囊牌对其一名目标角色生效前，对此锦囊牌使用。抵消此牌，然后你令对与该角色势力相同的所有角色结算的此牌不是【无懈可击】的合法目标，若如此做，每当此牌对这些角色中的一名角色生效前，抵消此牌。",
+        "1v1": "每当锦囊牌生效前，对此锦囊牌使用。抵消此锦囊牌。"
+      },
+      "english": "### Standard\nWhen target scroll is about to activate\nTarget: Scroll\nEffect: Negate the effect of a Scroll card before the effect activates on a target.\n### 3v3\nTarget: Scroll\nEffect: Negate the effect of a \"Scroll\" card before the effect activates on a target.",
+      "tags": [
+        "锦囊牌"
+      ],
+      "raw": "|!类别|!子类|!名称|!所属包|!小计|!花色|\n| 锦囊牌 | 非延时 | 无懈可击 | 标 | 3 |♠(J) ♣(Q/K)|\n|~|~|~| EX | 1 |@@color:red;♦@@(Q)|\n|~|~|~| 军 | 3 |♠(K) @@color:red;♥@@(A/K)|\n|~| 非延时 | 无懈可击 | 国标 | 1 |♠(J)|\n|~|~| 无懈可击·国 | 国标 | 3 |♣(K) @@color:red;♦@@(Q)|\n|~| 非延时 | 无懈可击 | 3v3 | 4 |♠(J) @@color:red;♥@@(Q) ♣(K) @@color:red;♦@@(Q)|\n|~| 非延时 | 无懈可击 | 1v1 | 2 |@@color:red;♥@@(K) ♣(K)|\n| Scroll | Undelayed | Ward | S |  3 |♠(J) ♣(Q/K)|\n|~|~|~| EX | 1 |@@color:red;♦@@(Q)|\n|~| Undelayed | Ward | 3v3 | 2 |@@color:red;♥@@(Q) ♣(Q)|\n!游戏牌描述\n!!标准 & 国战 & 3v3\n每当锦囊牌对其一个目标生效前，对此锦囊牌使用。抵消此牌。\n!!国战\n①每当锦囊牌对其一个目标生效前，对此锦囊牌使用。抵消此牌。\n②每当锦囊牌对其一名目标角色生效前，对此锦囊牌使用。抵消此牌，然后你令对与该角色势力相同的所有角色结算的此牌不是【无懈可击】的合法目标，若如此做，每当此牌对这些角色中的一名角色生效前，抵消此牌。\n!!1v1\n每当锦囊牌生效前，对此锦囊牌使用。抵消此锦囊牌。\n!!English\n!!!Standard\nWhen target scroll is about to activate\nTarget: Scroll\nEffect: Negate the effect of a Scroll card before the effect activates on a target.\n!!!3v3\nTarget: @@color:red;Scroll@@\nEffect: Negate the effect of a \"@@color:red;Scroll@@\" card before the effect activates on a target.",
+      "source": "index.html"
+    },
+    {
+      "title": "木牛流马",
+      "name": "木牛流马",
+      "nameEn": null,
+      "names": [
+        "木牛流马"
+      ],
+      "category": "装备牌",
+      "categoryEn": null,
+      "subtype": "宝物",
+      "subtypeEn": null,
+      "packs": [
+        "破"
+      ],
+      "packNames": [
+        "界限突破"
+      ],
+      "packsEn": [],
+      "countsByPack": {
+        "破": 1
+      },
+      "countsByPackEn": {},
+      "mainCount": 1,
+      "attackRange": null,
+      "versions": [
+        {
+          "code": null,
+          "name": "木牛流马",
+          "category": "装备牌",
+          "subtype": "宝物",
+          "pack": "破",
+          "packName": "界限突破",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♦",
+              "ranks": [
+                "5"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♦(5)",
+          "lang": "zh"
+        }
+      ],
+      "descriptions": {
+        "标准": "出牌阶段限一次，你可以将一张手牌扣置于装备区里的【木牛流马】下，称为“粮”，若如此做，你可以将【木牛流马】置入一名角色的装备区；你可以将因使用或打出而移动至少一张手牌改为移动符合牌面信息限制的等量的“粮”。\n◆一名角色装备区里的【木牛流马】下的“粮”对该角色可见。\n◆若装备区里的【木牛流马】不因交换而移动到一名角色的装备区外，所有“粮”置入弃牌堆。"
+      },
+      "english": null,
+      "tags": [
+        "装备牌"
+      ],
+      "raw": "|!类别|!子类|!名称|!所属包|!小计|!花色|\n| 装备牌 | 宝物 | 木牛流马 | 破 | 1 |@@color:red;♦@@(5)|\n!游戏牌描述\n!!标准\n出牌阶段限一次，你可以将一张手牌扣置于装备区里的【木牛流马】下，称为“粮”，若如此做，你可以将【木牛流马】置入一名角色的装备区；你可以将因使用或打出而移动至少一张手牌改为移动符合牌面信息限制的等量的“粮”。\n>◆一名角色装备区里的【木牛流马】下的“粮”对该角色可见。\n\n>◆若装备区里的【木牛流马】不因交换而移动到一名角色的装备区外，所有“粮”置入弃牌堆。",
+      "source": "index.html"
+    },
+    {
+      "title": "朱雀羽扇",
+      "name": "朱雀羽扇",
+      "nameEn": null,
+      "names": [
+        "朱雀羽扇"
+      ],
+      "category": "装备牌",
+      "categoryEn": null,
+      "subtype": "武器",
+      "subtypeEn": null,
+      "packs": [
+        "军",
+        "国标"
+      ],
+      "packNames": [
+        "军争篇",
+        "国战标准版"
+      ],
+      "packsEn": [],
+      "countsByPack": {
+        "军": 1,
+        "国标": 1
+      },
+      "countsByPackEn": {},
+      "mainCount": 1,
+      "attackRange": 4,
+      "versions": [
+        {
+          "code": null,
+          "name": "朱雀羽扇",
+          "category": "装备牌",
+          "subtype": "武器",
+          "pack": "军",
+          "packName": "军争篇",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♦",
+              "ranks": [
+                "A"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♦(A)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "朱雀羽扇",
+          "category": "装备牌",
+          "subtype": "武器",
+          "pack": "国标",
+          "packName": "国战标准版",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♦",
+              "ranks": [
+                "A"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♦(A)",
+          "lang": "zh"
+        }
+      ],
+      "descriptions": {
+        "标准 & 国战": "你可以将一张普通【杀】当火【杀】使用；每当你视为使用普通【杀】前，你可以将之改为视为使用火【杀】。\n（攻击范围：4）"
+      },
+      "english": null,
+      "tags": [
+        "装备牌"
+      ],
+      "raw": "|!类别|!子类|!名称|!所属包|!小计|!花色|\n| 装备牌 | 武器 | 朱雀羽扇 | 军 | 1 |@@color:red;♦@@(A)|\n|~| 武器 | 朱雀羽扇 | 国标 | 1 |@@color:red;♦@@(A)|\n!游戏牌描述\n!!标准 & 国战\n你可以将一张普通【杀】当火【杀】使用；每当你视为使用普通【杀】前，你可以将之改为视为使用火【杀】。\n（攻击范围：4）",
+      "source": "index.html"
+    },
+    {
+      "title": "杀",
+      "name": "杀",
+      "nameEn": "Strike",
+      "names": [
+        "杀",
+        "火杀",
+        "雷杀"
+      ],
+      "category": "基本牌",
+      "categoryEn": "Basic",
+      "subtype": "杀",
+      "subtypeEn": "Strike",
+      "packs": [
+        "标",
+        "军",
+        "国标",
+        "3v3",
+        "1v1"
+      ],
+      "packNames": [
+        "标准版",
+        "军争篇",
+        "国战标准版",
+        "3v3",
+        "1v1"
+      ],
+      "packsEn": [
+        "S"
+      ],
+      "countsByPack": {
+        "标": 30,
+        "军": 14,
+        "国标": 29,
+        "3v3": 30,
+        "1v1": 16
+      },
+      "countsByPackEn": {
+        "S": 30
+      },
+      "mainCount": 30,
+      "attackRange": null,
+      "versions": [
+        {
+          "code": null,
+          "name": "杀",
+          "category": "基本牌",
+          "subtype": "杀",
+          "pack": "标",
+          "packName": "标准版",
+          "count": 30,
+          "suitCount": 30,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "7",
+                "8",
+                "8",
+                "9",
+                "9",
+                "10",
+                "10"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♥",
+              "ranks": [
+                "10",
+                "10",
+                "J"
+              ],
+              "color": "红"
+            },
+            {
+              "suit": "♣",
+              "ranks": [
+                "2",
+                "3",
+                "4",
+                "5",
+                "6",
+                "7",
+                "8",
+                "8",
+                "9",
+                "9",
+                "10",
+                "10",
+                "J",
+                "J"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♦",
+              "ranks": [
+                "6",
+                "7",
+                "8",
+                "9",
+                "10",
+                "K"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♠(7/8/8/9/9/10/10) ♥(10/10/J) ♣(2/3/4/5/6/7/8/8/9/9/10/10/J/J) ♦(6/7/8/9/10/K)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "火杀",
+          "category": "基本牌",
+          "subtype": "杀",
+          "pack": "军",
+          "packName": "军争篇",
+          "count": 5,
+          "suitCount": 5,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♥",
+              "ranks": [
+                "4",
+                "7",
+                "10"
+              ],
+              "color": "红"
+            },
+            {
+              "suit": "♦",
+              "ranks": [
+                "4",
+                "5"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♥(4/7/10) ♦(4/5)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "雷杀",
+          "category": "基本牌",
+          "subtype": "杀",
+          "pack": "军",
+          "packName": "军争篇",
+          "count": 9,
+          "suitCount": 9,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "4",
+                "5",
+                "6",
+                "7",
+                "8"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♣",
+              "ranks": [
+                "5",
+                "6",
+                "7",
+                "8"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(4/5/6/7/8) ♣(5/6/7/8)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "杀",
+          "category": "基本牌",
+          "subtype": "杀",
+          "pack": "国标",
+          "packName": "国战标准版",
+          "count": 21,
+          "suitCount": 21,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "5",
+                "7",
+                "8",
+                "8",
+                "9",
+                "10",
+                "J"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♥",
+              "ranks": [
+                "10",
+                "Q"
+              ],
+              "color": "红"
+            },
+            {
+              "suit": "♣",
+              "ranks": [
+                "2",
+                "3",
+                "4",
+                "5",
+                "8",
+                "9",
+                "10",
+                "J",
+                "J"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♦",
+              "ranks": [
+                "10",
+                "J",
+                "Q"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♠(5/7/8/8/9/10/J) ♥(10/Q) ♣(2/3/4/5/8/9/10/J/J) ♦(10/J/Q)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "火杀",
+          "category": "基本牌",
+          "subtype": "杀",
+          "pack": "国标",
+          "packName": "国战标准版",
+          "count": 3,
+          "suitCount": 3,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♥",
+              "ranks": [
+                "4"
+              ],
+              "color": "红"
+            },
+            {
+              "suit": "♦",
+              "ranks": [
+                "4",
+                "5"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♥(4) ♦(4/5)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "雷杀",
+          "category": "基本牌",
+          "subtype": "杀",
+          "pack": "国标",
+          "packName": "国战标准版",
+          "count": 5,
+          "suitCount": 5,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "6",
+                "7"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♣",
+              "ranks": [
+                "6",
+                "7",
+                "8"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(6/7) ♣(6/7/8)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "杀",
+          "category": "基本牌",
+          "subtype": "杀",
+          "pack": "3v3",
+          "packName": "3v3",
+          "count": 30,
+          "suitCount": 30,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "7",
+                "8",
+                "8",
+                "9",
+                "9",
+                "10",
+                "10"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♥",
+              "ranks": [
+                "10",
+                "10",
+                "J"
+              ],
+              "color": "红"
+            },
+            {
+              "suit": "♣",
+              "ranks": [
+                "2",
+                "3",
+                "4",
+                "5",
+                "6",
+                "7",
+                "8",
+                "8",
+                "9",
+                "9",
+                "10",
+                "10",
+                "J",
+                "J"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♦",
+              "ranks": [
+                "6",
+                "7",
+                "8",
+                "9",
+                "10",
+                "K"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♠(7/8/8/9/9/10/10) ♥(10/10/J) ♣(2/3/4/5/6/7/8/8/9/9/10/10/J/J) ♦(6/7/8/9/10/K)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "杀",
+          "category": "基本牌",
+          "subtype": "杀",
+          "pack": "1v1",
+          "packName": "1v1",
+          "count": 16,
+          "suitCount": 16,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "5",
+                "7",
+                "8",
+                "10"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♥",
+              "ranks": [
+                "10",
+                "J"
+              ],
+              "color": "红"
+            },
+            {
+              "suit": "♣",
+              "ranks": [
+                "4",
+                "5",
+                "6",
+                "8",
+                "9",
+                "10",
+                "J"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♦",
+              "ranks": [
+                "6",
+                "9",
+                "K"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♠(5/7/8/10) ♥(10/J) ♣(4/5/6/8/9/10/J) ♦(6/9/K)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "Strike",
+          "category": "Basic",
+          "subtype": "Strike",
+          "pack": "S",
+          "packName": "英文版（Standard）",
+          "count": 30,
+          "suitCount": 30,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "7",
+                "8",
+                "8",
+                "9",
+                "9",
+                "10",
+                "10"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♥",
+              "ranks": [
+                "10",
+                "10",
+                "J"
+              ],
+              "color": "红"
+            },
+            {
+              "suit": "♣",
+              "ranks": [
+                "2",
+                "3",
+                "4",
+                "5",
+                "6",
+                "7",
+                "8",
+                "8",
+                "9",
+                "9",
+                "10",
+                "10",
+                "J",
+                "J"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♦",
+              "ranks": [
+                "6",
+                "7",
+                "8",
+                "9",
+                "10",
+                "K"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♠(7/8/8/9/9/10/10) ♥(10/10/J) ♣(2/3/4/5/6/7/8/8/9/9/10/10/J/J) ♦(6/7/8/9/10/K)",
+          "lang": "en"
+        }
+      ],
+      "descriptions": {
+        "标准 & 国战 & 3v3": "出牌阶段限一次，对你攻击范围内的一名角色使用。你对目标角色造成1点伤害。\n◆普通【杀】造成无属性伤害，火【杀】造成火焰伤害，雷【杀】造成雷电伤害。",
+        "1v1": "出牌阶段限一次，对对手使用。你对目标角色造成1点伤害。"
+      },
+      "english": "Play Phase\nTarget: Another Hero within your Attack Range\nEffect: Target takes damage of 1.",
+      "tags": [
+        "基本牌"
+      ],
+      "raw": "|!类别|!子类|!名称|!所属包|!小计|!花色|\n| 基本牌 | 杀 | 杀 | 标 | 30 |♠(7/8/8/9/9/10/10) @@color:red;♥@@(10/10/J) ♣(2/3/4/5/6/7/8/8/9/9/10/10/J/J) @@color:red;♦@@(6/7/8/9/10/K)|\n|~|~| 火杀 | 军 | 5 |@@color:red;♥@@(4/7/10) @@color:red;♦@@(4/5)|\n|~|~| 雷杀 | 军 | 9 |♠(4/5/6/7/8) ♣(5/6/7/8)|\n|~| 杀 | 杀 | 国标 | 21 |♠(5/7/8/8/9/10/J) @@color:red;♥@@(10/Q) ♣(2/3/4/5/8/9/10/J/J) @@color:red;♦@@(10/J/Q)|\n|~|~| 火杀 | 国标 | 3 |@@color:red;♥@@(4) @@color:red;♦@@(4/5)|\n|~|~| 雷杀 | 国标 | 5 |♠(6/7) ♣(6/7/8)|\n|~| 杀 | 杀 | 3v3 | 30 |♠(7/8/8/9/9/10/10) @@color:red;♥@@(10/10/J) ♣(2/3/4/5/6/7/8/8/9/9/10/10/J/J) @@color:red;♦@@(6/7/8/9/10/K)|\n|~| 杀 | 杀 | 1v1 | 16 |♠(5/7/8/10) @@color:red;♥@@(10/J) ♣(4/5/6/8/9/10/J) @@color:red;♦@@(6/9/K)|\n| Basic | Strike | Strike | S | 30 |♠(7/8/8/9/9/10/10) @@color:red;♥@@(10/10/J) ♣(2/3/4/5/6/7/8/8/9/9/10/10/J/J) @@color:red;♦@@(6/7/8/9/10/K)|\n!游戏牌描述\n!!标准 & 国战 & 3v3\n出牌阶段限一次，对你攻击范围内的一名角色使用。你对目标角色造成1点伤害。\n>◆普通【杀】造成无属性伤害，火【杀】造成火焰伤害，雷【杀】造成雷电伤害。\n!!1v1\n出牌阶段限一次，对对手使用。你对目标角色造成1点伤害。\n!!English\nPlay Phase\nTarget: Another Hero within your Attack Range\nEffect: Target takes damage of 1.",
+      "source": "index.html"
+    },
+    {
+      "title": "桃",
+      "name": "桃",
+      "nameEn": "Peach",
+      "names": [
+        "桃"
+      ],
+      "category": "基本牌",
+      "categoryEn": "Basic",
+      "subtype": "桃",
+      "subtypeEn": "Peach",
+      "packs": [
+        "标",
+        "军",
+        "国标",
+        "3v3",
+        "1v1"
+      ],
+      "packNames": [
+        "标准版",
+        "军争篇",
+        "国战标准版",
+        "3v3",
+        "1v1"
+      ],
+      "packsEn": [
+        "S"
+      ],
+      "countsByPack": {
+        "标": 8,
+        "军": 4,
+        "国标": 8,
+        "3v3": 8,
+        "1v1": 4
+      },
+      "countsByPackEn": {
+        "S": 8
+      },
+      "mainCount": 8,
+      "attackRange": null,
+      "versions": [
+        {
+          "code": null,
+          "name": "桃",
+          "category": "基本牌",
+          "subtype": "桃",
+          "pack": "标",
+          "packName": "标准版",
+          "count": 8,
+          "suitCount": 8,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♥",
+              "ranks": [
+                "3",
+                "4",
+                "6",
+                "7",
+                "8",
+                "9",
+                "Q"
+              ],
+              "color": "红"
+            },
+            {
+              "suit": "♦",
+              "ranks": [
+                "Q"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♥(3/4/6/7/8/9/Q) ♦(Q)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "桃",
+          "category": "基本牌",
+          "subtype": "桃",
+          "pack": "军",
+          "packName": "军争篇",
+          "count": 4,
+          "suitCount": 4,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♥",
+              "ranks": [
+                "5",
+                "6"
+              ],
+              "color": "红"
+            },
+            {
+              "suit": "♦",
+              "ranks": [
+                "2",
+                "3"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♥(5/6) ♦(2/3)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "桃",
+          "category": "基本牌",
+          "subtype": "桃",
+          "pack": "国标",
+          "packName": "国战标准版",
+          "count": 8,
+          "suitCount": 8,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♥",
+              "ranks": [
+                "4",
+                "6",
+                "7",
+                "8",
+                "9",
+                "10",
+                "Q"
+              ],
+              "color": "红"
+            },
+            {
+              "suit": "♦",
+              "ranks": [
+                "2"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♥(4/6/7/8/9/10/Q) ♦(2)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "桃",
+          "category": "基本牌",
+          "subtype": "桃",
+          "pack": "3v3",
+          "packName": "3v3",
+          "count": 8,
+          "suitCount": 8,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♥",
+              "ranks": [
+                "3",
+                "4",
+                "6",
+                "7",
+                "8",
+                "9",
+                "Q"
+              ],
+              "color": "红"
+            },
+            {
+              "suit": "♦",
+              "ranks": [
+                "Q"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♥(3/4/6/7/8/9/Q) ♦(Q)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "桃",
+          "category": "基本牌",
+          "subtype": "桃",
+          "pack": "1v1",
+          "packName": "1v1",
+          "count": 4,
+          "suitCount": 4,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♥",
+              "ranks": [
+                "3",
+                "4",
+                "9"
+              ],
+              "color": "红"
+            },
+            {
+              "suit": "♦",
+              "ranks": [
+                "Q"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♥(3/4/9) ♦(Q)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "Peach",
+          "category": "Basic",
+          "subtype": "Peach",
+          "pack": "S",
+          "packName": "英文版（Standard）",
+          "count": 8,
+          "suitCount": 8,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♥",
+              "ranks": [
+                "3",
+                "4",
+                "6",
+                "7",
+                "8",
+                "9",
+                "Q"
+              ],
+              "color": "红"
+            },
+            {
+              "suit": "♦",
+              "ranks": [
+                "Q"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♥(3/4/6/7/8/9/Q) ♦(Q)",
+          "lang": "en"
+        }
+      ],
+      "descriptions": {
+        "标准 & 国战 & 3v3 & 1v1": "①出牌阶段，对已受伤的你使用。目标角色回复1点体力。\n②每当一名角色处于濒死状态时，对处于濒死状态的该角色使用。目标角色回复1点体力。"
+      },
+      "english": "Play Phase or when a hero is Near Death\nTarget: On yourself during play phase, or on a hero that is Near Death\nEffect: Hero Regains one Life.",
+      "tags": [
+        "基本牌"
+      ],
+      "raw": "|!类别|!子类|!名称|!所属包|!小计|!花色|\n| 基本牌 | 桃 | 桃 | 标 | 8 |@@color:red;♥@@(3/4/6/7/8/9/Q) @@color:red;♦@@(Q)|\n|~|~|~| 军 | 4 |@@color:red;♥@@(5/6) @@color:red;♦@@(2/3)|\n|~| 桃 | 桃 | 国标 | 8 |@@color:red;♥@@(4/6/7/8/9/10/Q) @@color:red;♦@@(2)|\n|~| 桃 | 桃 | 3v3 | 8 |@@color:red;♥@@(3/4/6/7/8/9/Q) @@color:red;♦@@(Q)|\n|~| 桃 | 桃 | 1v1 | 4 |@@color:red;♥@@(3/4/9) @@color:red;♦@@(Q)|\n| Basic | Peach | Peach | S | 8 |@@color:red;♥@@(3/4/6/7/8/9/Q) @@color:red;♦@@(Q)|\n!游戏牌描述\n!!标准 & 国战 & 3v3 & 1v1\n①出牌阶段，对已受伤的你使用。目标角色回复1点体力。\n②每当一名角色处于濒死状态时，对处于濒死状态的该角色使用。目标角色回复1点体力。\n!!English\nPlay Phase or when a hero is Near Death\nTarget: On yourself during play phase, or on a hero that is Near Death\nEffect: Hero Regains one Life.",
+      "source": "index.html"
+    },
+    {
+      "title": "桃园结义",
+      "name": "桃园结义",
+      "nameEn": "Peach Garden",
+      "names": [
+        "桃园结义"
+      ],
+      "category": "锦囊牌",
+      "categoryEn": "Scroll",
+      "subtype": "非延时",
+      "subtypeEn": "Undelayed",
+      "packs": [
+        "标",
+        "国标",
+        "3v3"
+      ],
+      "packNames": [
+        "标准版",
+        "国战标准版",
+        "3v3"
+      ],
+      "packsEn": [
+        "S"
+      ],
+      "countsByPack": {
+        "标": 1,
+        "国标": 1,
+        "3v3": 1
+      },
+      "countsByPackEn": {
+        "S": 1
+      },
+      "mainCount": 1,
+      "attackRange": null,
+      "versions": [
+        {
+          "code": null,
+          "name": "桃园结义",
+          "category": "锦囊牌",
+          "subtype": "非延时",
+          "pack": "标",
+          "packName": "标准版",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♥",
+              "ranks": [
+                "A"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♥(A)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "桃园结义",
+          "category": "锦囊牌",
+          "subtype": "非延时",
+          "pack": "国标",
+          "packName": "国战标准版",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♥",
+              "ranks": [
+                "A"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♥(A)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "桃园结义",
+          "category": "锦囊牌",
+          "subtype": "非延时",
+          "pack": "3v3",
+          "packName": "3v3",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♥",
+              "ranks": [
+                "A"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♥(A)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "Peach Garden",
+          "category": "Scroll",
+          "subtype": "Undelayed",
+          "pack": "S",
+          "packName": "英文版（Standard）",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♥",
+              "ranks": [
+                "A"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♥(A)",
+          "lang": "en"
+        }
+      ],
+      "descriptions": {
+        "标准 & 国战": "出牌阶段，对所有角色使用。目标角色回复1点体力。\n◆【桃园结义】对未受伤的角色无效。",
+        "1v1": "出牌阶段，对所有角色使用。（声明使用牌时）你选择此牌的结算顺序。目标角色回复1点体力。\n◆【桃园结义】对未受伤的角色无效。"
+      },
+      "english": "Play Phase\nTarget: All Heroes\nEffect: All Heroes regain 1 unit of life in turn order, starting with the Hero who used this card.",
+      "tags": [
+        "锦囊牌"
+      ],
+      "raw": "|!类别|!子类|!名称|!所属包|!小计|!花色|\n| 锦囊牌 | 非延时 | 桃园结义 | 标 | 1 |@@color:red;♥@@(A)|\n|~| 非延时 | 桃园结义 | 国标 | 1 |@@color:red;♥@@(A)|\n|~| 非延时 | 桃园结义 | 3v3 | 1 |@@color:red;♥@@(A)|\n| Scroll | Undelayed | Peach Garden | S | 1 |@@color:red;♥@@(A)|\n!游戏牌描述\n!!标准 & 国战\n出牌阶段，对所有角色使用。目标角色回复1点体力。\n>◆【桃园结义】对未受伤的角色无效。\n!!1v1\n出牌阶段，对所有角色使用。（声明使用牌时）你选择此牌的结算顺序。目标角色回复1点体力。\n>◆【桃园结义】对未受伤的角色无效。\n!!English\nPlay Phase\nTarget: All Heroes\nEffect: All Heroes regain 1 unit of life in turn order, starting with the Hero who used this card.",
+      "source": "index.html"
+    },
+    {
+      "title": "水淹七军",
+      "name": "水淹七军",
+      "nameEn": null,
+      "names": [
+        "水淹七军"
+      ],
+      "category": "锦囊牌",
+      "categoryEn": null,
+      "subtype": "非延时",
+      "subtypeEn": null,
+      "packs": [
+        "1v1"
+      ],
+      "packNames": [
+        "1v1"
+      ],
+      "packsEn": [],
+      "countsByPack": {
+        "1v1": 1
+      },
+      "countsByPackEn": {},
+      "mainCount": 1,
+      "attackRange": null,
+      "versions": [
+        {
+          "code": null,
+          "name": "水淹七军",
+          "category": "锦囊牌",
+          "subtype": "非延时",
+          "pack": "1v1",
+          "packName": "1v1",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♣",
+              "ranks": [
+                "7"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♣(7)",
+          "lang": "zh"
+        }
+      ],
+      "descriptions": {
+        "1v1": "出牌阶段，对对手使用。目标角色选择一项：1.弃置装备区里的所有牌；2.受到你造成的1点伤害。"
+      },
+      "english": null,
+      "tags": [
+        "锦囊牌"
+      ],
+      "raw": "|!类别|!子类|!名称|!所属包|!小计|!花色|\n| 锦囊牌 | 非延时 | 水淹七军 | 1v1 | 1 |♣(7)|\n!游戏牌描述\n!!1v1\n出牌阶段，对对手使用。目标角色选择一项：1.弃置装备区里的所有牌；2.受到你造成的1点伤害。",
+      "source": "index.html"
+    },
+    {
+      "title": "火攻",
+      "name": "火攻",
+      "nameEn": null,
+      "names": [
+        "火攻"
+      ],
+      "category": "锦囊牌",
+      "categoryEn": null,
+      "subtype": "非延时",
+      "subtypeEn": null,
+      "packs": [
+        "军",
+        "国标"
+      ],
+      "packNames": [
+        "军争篇",
+        "国战标准版"
+      ],
+      "packsEn": [],
+      "countsByPack": {
+        "军": 3,
+        "国标": 2
+      },
+      "countsByPackEn": {},
+      "mainCount": 3,
+      "attackRange": null,
+      "versions": [
+        {
+          "code": null,
+          "name": "火攻",
+          "category": "锦囊牌",
+          "subtype": "非延时",
+          "pack": "军",
+          "packName": "军争篇",
+          "count": 3,
+          "suitCount": 3,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♥",
+              "ranks": [
+                "2",
+                "3"
+              ],
+              "color": "红"
+            },
+            {
+              "suit": "♦",
+              "ranks": [
+                "Q"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♥(2/3) ♦(Q)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "火攻",
+          "category": "锦囊牌",
+          "subtype": "非延时",
+          "pack": "国标",
+          "packName": "国战标准版",
+          "count": 2,
+          "suitCount": 2,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♥",
+              "ranks": [
+                "2",
+                "3"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♥(2/3)",
+          "lang": "zh"
+        }
+      ],
+      "descriptions": {
+        "标准 & 国战": "出牌阶段，对有手牌的一名其他角色使用。目标角色展示一张手牌，然后你可以弃置与此牌花色相同的一张手牌，若如此做，该角色受到你造成的1点火焰伤害。"
+      },
+      "english": null,
+      "tags": [
+        "锦囊牌"
+      ],
+      "raw": "|!类别|!子类|!名称|!所属包|!小计|!花色|\n| 锦囊牌 | 非延时 | 火攻 | 军 | 3 |@@color:red;♥@@(2/3) @@color:red;♦@@(Q)|\n|~| 非延时 | 火攻 | 国标 | 2 |@@color:red;♥@@(2/3)|\n!游戏牌描述\n!!标准 & 国战\n出牌阶段，对有手牌的一名其他角色使用。目标角色展示一张手牌，然后你可以弃置与此牌花色相同的一张手牌，若如此做，该角色受到你造成的1点火焰伤害。",
+      "source": "index.html"
+    },
+    {
+      "title": "白银狮子",
+      "name": "白银狮子",
+      "nameEn": null,
+      "names": [
+        "白银狮子"
+      ],
+      "category": "装备牌",
+      "categoryEn": null,
+      "subtype": "防具",
+      "subtypeEn": null,
+      "packs": [
+        "军",
+        "国标"
+      ],
+      "packNames": [
+        "军争篇",
+        "国战标准版"
+      ],
+      "packsEn": [],
+      "countsByPack": {
+        "军": 1,
+        "国标": 1
+      },
+      "countsByPackEn": {},
+      "mainCount": 1,
+      "attackRange": null,
+      "versions": [
+        {
+          "code": null,
+          "name": "白银狮子",
+          "category": "装备牌",
+          "subtype": "防具",
+          "pack": "军",
+          "packName": "军争篇",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♣",
+              "ranks": [
+                "A"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♣(A)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "白银狮子",
+          "category": "装备牌",
+          "subtype": "防具",
+          "pack": "国标",
+          "packName": "国战标准版",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♣",
+              "ranks": [
+                "A"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♣(A)",
+          "lang": "zh"
+        }
+      ],
+      "descriptions": {
+        "标准 & 国战": "锁定技。每当你受到伤害时，若此伤害多于1点，你防止多余的伤害；每当你失去装备区里的【白银狮子】后，你回复1点体力。\n【白银狮子②】在【白银狮子】置入装备区以外的区域前触发，置入此区域后执行回复体力的效果。"
+      },
+      "english": null,
+      "tags": [
+        "装备牌"
+      ],
+      "raw": "|!类别|!子类|!名称|!所属包|!小计|!花色|\n| 装备牌 | 武器 | 白银狮子 | 军 | 1 |♣(A)|\n|~| 武器 | 白银狮子 | 国标 | 1 |♣(A)|\n!游戏牌描述\n!!标准 & 国战\n''锁定技''。每当你受到伤害时，若此伤害多于1点，你防止多余的伤害；每当你失去装备区里的【白银狮子】后，你回复1点体力。\n>【白银狮子②】在【白银狮子】置入装备区以外的区域前触发，置入此区域后执行回复体力的效果。",
+      "source": "index.html",
+      "subtypeOriginal": "武器"
+    },
+    {
+      "title": "知己知彼",
+      "name": "知己知彼",
+      "nameEn": null,
+      "names": [
+        "知己知彼"
+      ],
+      "category": "锦囊牌",
+      "categoryEn": null,
+      "subtype": "非延时",
+      "subtypeEn": null,
+      "packs": [
+        "国标"
+      ],
+      "packNames": [
+        "国战标准版"
+      ],
+      "packsEn": [],
+      "countsByPack": {
+        "国标": 2
+      },
+      "countsByPackEn": {},
+      "mainCount": 2,
+      "attackRange": null,
+      "versions": [
+        {
+          "code": null,
+          "name": "知己知彼",
+          "category": "锦囊牌",
+          "subtype": "非延时",
+          "pack": "国标",
+          "packName": "国战标准版",
+          "count": 2,
+          "suitCount": 2,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♣",
+              "ranks": [
+                "3",
+                "4"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♣(3/4)",
+          "lang": "zh"
+        }
+      ],
+      "descriptions": {
+        "国战": "出牌阶段，对一名其他角色使用。你选择一项：1.观看目标角色的暗置的一张武将牌；2.观看目标角色的所有手牌。\n◆你可以重铸此牌。"
+      },
+      "english": null,
+      "tags": [
+        "锦囊牌"
+      ],
+      "raw": "|!类别|!子类|!名称|!所属包|!小计|!花色|\n| 锦囊牌 | 非延时 | 知己知彼 | 国标 | 2 |♣(3/4)|\n!游戏牌描述\n!!国战\n出牌阶段，对一名其他角色使用。你选择一项：1.观看目标角色的暗置的一张武将牌；2.观看目标角色的所有手牌。\n>◆你可以重铸此牌。",
+      "source": "index.html"
+    },
+    {
+      "title": "藤甲",
+      "name": "藤甲",
+      "nameEn": null,
+      "names": [
+        "藤甲"
+      ],
+      "category": "装备牌",
+      "categoryEn": null,
+      "subtype": "防具",
+      "subtypeEn": null,
+      "packs": [
+        "军",
+        "国标"
+      ],
+      "packNames": [
+        "军争篇",
+        "国战标准版"
+      ],
+      "packsEn": [],
+      "countsByPack": {
+        "军": 2,
+        "国标": 1
+      },
+      "countsByPackEn": {},
+      "mainCount": 2,
+      "attackRange": null,
+      "versions": [
+        {
+          "code": null,
+          "name": "藤甲",
+          "category": "装备牌",
+          "subtype": "防具",
+          "pack": "军",
+          "packName": "军争篇",
+          "count": 2,
+          "suitCount": 2,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "2"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♣",
+              "ranks": [
+                "2"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(2) ♣(2)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "藤甲",
+          "category": "装备牌",
+          "subtype": "防具",
+          "pack": "国标",
+          "packName": "国战标准版",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♣",
+              "ranks": [
+                "2"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♣(2)",
+          "lang": "zh"
+        }
+      ],
+      "descriptions": {
+        "标准 & 国战": "锁定技。【南蛮入侵】、【万箭齐发】和普通【杀】对你无效；每当你受到火焰伤害时，你令此伤害+1。"
+      },
+      "english": null,
+      "tags": [
+        "装备牌"
+      ],
+      "raw": "|!类别|!子类|!名称|!所属包|!小计|!花色|\n| 装备牌 | 武器 | 藤甲 | 军 | 2 |♠(2) ♣(2)|\n|~| 武器 | 藤甲 | 国标 | 1 |♣(2)|\n!游戏牌描述\n!!标准 & 国战\n''锁定技''。【南蛮入侵】、【万箭齐发】和普通【杀】对你无效；每当你受到火焰伤害时，你令此伤害+1。",
+      "source": "index.html",
+      "subtypeOriginal": "武器"
+    },
+    {
+      "title": "诸葛连弩",
+      "name": "诸葛连弩",
+      "nameEn": "Chu Ko Nu",
+      "names": [
+        "诸葛连弩",
+        "连弩"
+      ],
+      "category": "装备牌",
+      "categoryEn": "Equipment",
+      "subtype": "武器",
+      "subtypeEn": "Weapon",
+      "packs": [
+        "标",
+        "国标",
+        "3v3",
+        "1v1"
+      ],
+      "packNames": [
+        "标准版",
+        "国战标准版",
+        "3v3",
+        "1v1"
+      ],
+      "packsEn": [
+        "S",
+        "3v3"
+      ],
+      "countsByPack": {
+        "标": 2,
+        "国标": 1,
+        "3v3": 2,
+        "1v1": 1
+      },
+      "countsByPackEn": {
+        "S": 2,
+        "3v3": 2
+      },
+      "mainCount": 2,
+      "attackRange": 1,
+      "versions": [
+        {
+          "code": null,
+          "name": "诸葛连弩",
+          "category": "装备牌",
+          "subtype": "武器",
+          "pack": "标",
+          "packName": "标准版",
+          "count": 2,
+          "suitCount": 2,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♣",
+              "ranks": [
+                "A"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♦",
+              "ranks": [
+                "A"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♣(A) ♦(A)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "诸葛连弩",
+          "category": "装备牌",
+          "subtype": "武器",
+          "pack": "国标",
+          "packName": "国战标准版",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♦",
+              "ranks": [
+                "A"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♦(A)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "连弩",
+          "category": "装备牌",
+          "subtype": "武器",
+          "pack": "3v3",
+          "packName": "3v3",
+          "count": 2,
+          "suitCount": 2,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♣",
+              "ranks": [
+                "A"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♦",
+              "ranks": [
+                "A"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♣(A) ♦(A)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "诸葛连弩",
+          "category": "装备牌",
+          "subtype": "武器",
+          "pack": "1v1",
+          "packName": "1v1",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♦",
+              "ranks": [
+                "A"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♦(A)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "Chu Ko Nu",
+          "category": "Equipment",
+          "subtype": "Weapon",
+          "pack": "S",
+          "packName": "英文版（Standard）",
+          "count": 2,
+          "suitCount": 2,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♣",
+              "ranks": [
+                "A"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♦",
+              "ranks": [
+                "A"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♣(A) ♦(A)",
+          "lang": "en"
+        },
+        {
+          "code": null,
+          "name": "Lian Nu",
+          "category": "Equipment",
+          "subtype": "Weapon",
+          "pack": "3v3",
+          "packName": "3v3",
+          "count": 2,
+          "suitCount": 2,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♣",
+              "ranks": [
+                "A"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♦",
+              "ranks": [
+                "A"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♣(A) ♦(A)",
+          "lang": "en"
+        }
+      ],
+      "descriptions": {
+        "标准 & 国战 & 1v1": "🔓锁定技，你使用【杀】无次数限制。\n（攻击范围：1）",
+        "3v3": "🔓锁定技，你使用【杀】的额定次数上限为4。\n（攻击范围：1）"
+      },
+      "english": "### Standard (Chu Ko Nu)\nPlay Phase\nWhen equipped you can use any number of \"Strike\"(s) during your play phase.\n(Attack Range: 1)\n### 3v3 (Lian Nu)\nWhen equipped, you may use up to 4 \"Strikes\" during your play phase.\n(Attack Range: 1)",
+      "tags": [
+        "装备牌"
+      ],
+      "raw": "|!类别|!子类|!名称|!所属包|!小计|!花色|\n| 装备牌 | 武器 | 诸葛连弩 | 标 | 2 |♣(A) @@color:red;♦@@(A)|\n|~| 武器 | 诸葛连弩 | 国标 | 1 |@@color:red;♦@@(A)|\n|~| 武器 | 连弩 | 3v3 | 2 |♣(A) @@color:red;♦@@(A)|\n|~| 武器 | 诸葛连弩 | 1v1 | 1 |@@color:red;♦@@(A)|\n| Equipment | Weapon | Chu Ko Nu | S | 2 |♣(A) @@color:red;♦@@(A)|\n|~| Weapon | Lian Nu | 3v3 | 2 |♣(A) @@color:red;♦@@(A)|\n!游戏牌描述\n!!标准 & 国战 & 1v1\n🔓''锁定技''，你使用【杀】无次数限制。\n（攻击范围：1）\n!!3v3\n🔓''锁定技''，你使用【杀】的额定次数上限为4。\n（攻击范围：1）\n!!English\n!!!Standard (Chu Ko Nu)\nPlay Phase\nWhen equipped you can use any number of \"Strike\"(s) during your play phase.\n(Attack Range: 1)\n!!!3v3 (Lian Nu)\nWhen equipped, you may use up to 4 \"''Strikes''\" during your play phase.\n(Attack Range: 1)",
+      "source": "index.html"
+    },
+    {
+      "title": "贯石斧",
+      "name": "贯石斧",
+      "nameEn": "Stone Piercing Axe",
+      "names": [
+        "贯石斧"
+      ],
+      "category": "装备牌",
+      "categoryEn": "Equipment",
+      "subtype": "武器",
+      "subtypeEn": "Weapon",
+      "packs": [
+        "标",
+        "国标",
+        "3v3",
+        "1v1"
+      ],
+      "packNames": [
+        "标准版",
+        "国战标准版",
+        "3v3",
+        "1v1"
+      ],
+      "packsEn": [
+        "S"
+      ],
+      "countsByPack": {
+        "标": 1,
+        "国标": 1,
+        "3v3": 1,
+        "1v1": 1
+      },
+      "countsByPackEn": {
+        "S": 1
+      },
+      "mainCount": 1,
+      "attackRange": 3,
+      "versions": [
+        {
+          "code": null,
+          "name": "贯石斧",
+          "category": "装备牌",
+          "subtype": "武器",
+          "pack": "标",
+          "packName": "标准版",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♦",
+              "ranks": [
+                "5"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♦(5)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "贯石斧",
+          "category": "装备牌",
+          "subtype": "武器",
+          "pack": "国标",
+          "packName": "国战标准版",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♦",
+              "ranks": [
+                "5"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♦(5)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "贯石斧",
+          "category": "装备牌",
+          "subtype": "武器",
+          "pack": "3v3",
+          "packName": "3v3",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♦",
+              "ranks": [
+                "5"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♦(5)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "贯石斧",
+          "category": "装备牌",
+          "subtype": "武器",
+          "pack": "1v1",
+          "packName": "1v1",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♦",
+              "ranks": [
+                "5"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♦(5)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "Stone Piercing Axe",
+          "category": "Equipment",
+          "subtype": "Weapon",
+          "pack": "S",
+          "packName": "英文版（Standard）",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♦",
+              "ranks": [
+                "5"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♦(5)",
+          "lang": "en"
+        }
+      ],
+      "descriptions": {
+        "标准 & 国战 & 3v3 & 1v1": "每当你使用的【杀】被抵消时，你可以弃置两张牌，令此【杀】依然对当前目标生效。\n（攻击范围：3）"
+      },
+      "english": "When your \"Strike\" is \"Dodged\", you may discard two of your cards to force the target to take damage from the \"Strike\".\n(Attack Range: 3)",
+      "tags": [
+        "装备牌"
+      ],
+      "raw": "|!类别|!子类|!名称|!所属包|!小计|!花色|\n| 装备牌 | 武器 | 贯石斧 | 标 | 1 |@@color:red;♦@@(5)|\n|~| 武器 | 贯石斧 | 国标 | 1 |@@color:red;♦@@(5)|\n|~| 武器 | 贯石斧 | 3v3 | 1 |@@color:red;♦@@(5)|\n|~| 武器 | 贯石斧 | 1v1 | 1 |@@color:red;♦@@(5)|\n| Equipment | Weapon | Stone Piercing Axe | S | 1 |@@color:red;♦@@(5)|\n!游戏牌描述\n!!标准 & 国战 & 3v3 & 1v1\n每当你使用的【杀】被抵消时，你可以弃置两张牌，令此【杀】依然对当前目标生效。\n（攻击范围：3）\n!!English\nWhen your \"Strike\" is \"Dodged\", you may discard two of your cards to force the target to take damage from the \"Strike\".\n(Attack Range: 3)",
+      "source": "index.html"
+    },
+    {
+      "title": "过河拆桥",
+      "name": "过河拆桥",
+      "nameEn": "Dismantle",
+      "names": [
+        "过河拆桥"
+      ],
+      "category": "锦囊牌",
+      "categoryEn": "Scroll",
+      "subtype": "非延时",
+      "subtypeEn": "Undelayed",
+      "packs": [
+        "标",
+        "国标",
+        "3v3",
+        "1v1"
+      ],
+      "packNames": [
+        "标准版",
+        "国战标准版",
+        "3v3",
+        "1v1"
+      ],
+      "packsEn": [
+        "S"
+      ],
+      "countsByPack": {
+        "标": 5,
+        "国标": 3,
+        "3v3": 5,
+        "1v1": 3
+      },
+      "countsByPackEn": {
+        "S": 5
+      },
+      "mainCount": 5,
+      "attackRange": null,
+      "versions": [
+        {
+          "code": null,
+          "name": "过河拆桥",
+          "category": "锦囊牌",
+          "subtype": "非延时",
+          "pack": "标",
+          "packName": "标准版",
+          "count": 5,
+          "suitCount": 6,
+          "countMatchesSuits": false,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "3",
+                "4",
+                "Q"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♥",
+              "ranks": [
+                "Q"
+              ],
+              "color": "红"
+            },
+            {
+              "suit": "♣",
+              "ranks": [
+                "3",
+                "4"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(3/4/Q) ♥(Q) ♣(3/4)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "过河拆桥",
+          "category": "锦囊牌",
+          "subtype": "非延时",
+          "pack": "国标",
+          "packName": "国战标准版",
+          "count": 3,
+          "suitCount": 3,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "3",
+                "4"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♥",
+              "ranks": [
+                "Q"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♠(3/4) ♥(Q)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "过河拆桥",
+          "category": "锦囊牌",
+          "subtype": "非延时",
+          "pack": "3v3",
+          "packName": "3v3",
+          "count": 5,
+          "suitCount": 6,
+          "countMatchesSuits": false,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "3",
+                "4",
+                "Q"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♥",
+              "ranks": [
+                "Q"
+              ],
+              "color": "红"
+            },
+            {
+              "suit": "♣",
+              "ranks": [
+                "3",
+                "4"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(3/4/Q) ♥(Q) ♣(3/4)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "过河拆桥",
+          "category": "锦囊牌",
+          "subtype": "非延时",
+          "pack": "1v1",
+          "packName": "1v1",
+          "count": 3,
+          "suitCount": 3,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "3"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♥",
+              "ranks": [
+                "Q"
+              ],
+              "color": "红"
+            },
+            {
+              "suit": "♣",
+              "ranks": [
+                "3"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(3) ♥(Q) ♣(3)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "Dismantle",
+          "category": "Scroll",
+          "subtype": "Undelayed",
+          "pack": "S",
+          "packName": "英文版（Standard）",
+          "count": 5,
+          "suitCount": 6,
+          "countMatchesSuits": false,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "3",
+                "4",
+                "Q"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♥",
+              "ranks": [
+                "Q"
+              ],
+              "color": "红"
+            },
+            {
+              "suit": "♣",
+              "ranks": [
+                "3",
+                "4"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(3/4/Q) ♥(Q) ♣(3/4)",
+          "lang": "en"
+        }
+      ],
+      "descriptions": {
+        "标准 & 国战 & 3v3": "出牌阶段，对区域里有牌的一名其他角色使用。你弃置目标角色区域里的一张牌。",
+        "1v1": "出牌阶段，对有牌的对手使用。你选择一项：1.弃置目标角色装备区里的一张牌；2.令目标角色展示所有手牌，然后你弃置其中的一张牌。"
+      },
+      "english": "Play Phase\nTarget: Another Hero with card in his/her fields (Hand, Equipment, Judgment)\nEffect: Discard any one card from target's fields (Hand, Equipment, Judgment).",
+      "tags": [
+        "锦囊牌"
+      ],
+      "raw": "|!类别|!子类|!名称|!所属包|!小计|!花色|\n| 锦囊牌 | 非延时 | 过河拆桥 | 标 | 5 |♠(3/4/Q) @@color:red;♥@@(Q) ♣(3/4)|\n|~| 非延时 | 过河拆桥 | 国标 | 3 |♠(3/4) @@color:red;♥@@(Q)|\n|~| 非延时 | 过河拆桥 | 3v3 | 5 |♠(3/4/Q) @@color:red;♥@@(Q) ♣(3/4)|\n|~| 非延时 | 过河拆桥 | 1v1 | 3 |♠(3) @@color:red;♥@@(Q) ♣(3)|\n| Scroll | Undelayed | Dismantle | S | 5 |♠(3/4/Q) @@color:red;♥@@(Q) ♣(3/4)|\n!游戏牌描述\n!!标准 & 国战 & 3v3\n出牌阶段，对区域里有牌的一名其他角色使用。你弃置目标角色区域里的一张牌。\n!!1v1\n出牌阶段，对有牌的对手使用。你选择一项：1.弃置目标角色装备区里的一张牌；2.令目标角色展示所有手牌，然后你弃置其中的一张牌。\n!!English\nPlay Phase\nTarget: Another Hero with card in his/her fields (Hand, Equipment, Judgment)\nEffect: Discard any one card from target's fields (Hand, Equipment, Judgment).",
+      "source": "index.html"
+    },
+    {
+      "title": "远交近攻",
+      "name": "远交近攻",
+      "nameEn": null,
+      "names": [
+        "远交近攻"
+      ],
+      "category": "锦囊牌",
+      "categoryEn": null,
+      "subtype": "非延时",
+      "subtypeEn": null,
+      "packs": [
+        "国标"
+      ],
+      "packNames": [
+        "国战标准版"
+      ],
+      "packsEn": [],
+      "countsByPack": {
+        "国标": 1
+      },
+      "countsByPackEn": {},
+      "mainCount": 1,
+      "attackRange": null,
+      "versions": [
+        {
+          "code": null,
+          "name": "远交近攻",
+          "category": "锦囊牌",
+          "subtype": "非延时",
+          "pack": "国标",
+          "packName": "国战标准版",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♥",
+              "ranks": [
+                "9"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♥(9)",
+          "lang": "zh"
+        }
+      ],
+      "descriptions": {
+        "国战": "出牌阶段，对与你势力不同的一名角色使用。目标角色摸一张牌，然后你摸三张牌。"
+      },
+      "english": null,
+      "tags": [
+        "锦囊牌"
+      ],
+      "raw": "|!类别|!子类|!名称|!所属包|!小计|!花色|\n| 锦囊牌 | 非延时 | 远交近攻 | 国标 | 1 |@@color:red;♥@@(9)|\n!游戏牌描述\n!!国战\n出牌阶段，对与你势力不同的一名角色使用。目标角色摸一张牌，然后你摸三张牌。",
+      "source": "index.html"
+    },
+    {
+      "title": "酒",
+      "name": "酒",
+      "nameEn": null,
+      "names": [
+        "酒"
+      ],
+      "category": "基本牌",
+      "categoryEn": null,
+      "subtype": "酒",
+      "subtypeEn": null,
+      "packs": [
+        "军",
+        "国标"
+      ],
+      "packNames": [
+        "军争篇",
+        "国战标准版"
+      ],
+      "packsEn": [],
+      "countsByPack": {
+        "军": 5,
+        "国标": 3
+      },
+      "countsByPackEn": {},
+      "mainCount": 5,
+      "attackRange": null,
+      "versions": [
+        {
+          "code": null,
+          "name": "酒",
+          "category": "基本牌",
+          "subtype": "酒",
+          "pack": "军",
+          "packName": "军争篇",
+          "count": 5,
+          "suitCount": 5,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "3",
+                "9"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♣",
+              "ranks": [
+                "3",
+                "9"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♦",
+              "ranks": [
+                "9"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♠(3/9) ♣(3/9) ♦(9)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "酒",
+          "category": "基本牌",
+          "subtype": "酒",
+          "pack": "国标",
+          "packName": "国战标准版",
+          "count": 3,
+          "suitCount": 3,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "9"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♣",
+              "ranks": [
+                "9"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♦",
+              "ranks": [
+                "9"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♠(9) ♣(9) ♦(9)",
+          "lang": "zh"
+        }
+      ],
+      "descriptions": {
+        "标准 & 国战": "①出牌阶段限一次，对你使用。目标角色于此回合内使用的下一张【杀】伤害值基数+1。\n②每当你处于濒死状态时，对处于濒死状态的你使用。目标角色回复1点体力。\n◆【酒①】的状态类效果在目标角色使用下一张【杀】声明牌名时产生影响，将此【杀】的效果由“造成1点伤害”改为“造成2点伤害”。"
+      },
+      "english": null,
+      "tags": [
+        "基本牌"
+      ],
+      "raw": "|!类别|!子类|!名称|!所属包|!小计|!花色|\n| 基本牌 | 酒 | 酒 | 军 | 5 |♠(3/9) ♣(3/9) @@color:red;♦@@(9)|\n|~| 酒 | 酒 | 国标 | 3 |♠(9) ♣(9) @@color:red;♦@@(9)|\n!游戏牌描述\n!!标准 & 国战\n①出牌阶段限一次，对你使用。目标角色于此回合内使用的下一张【杀】伤害值基数+1。\n②每当你处于濒死状态时，对处于濒死状态的你使用。目标角色回复1点体力。\n>◆【酒①】的状态类效果在目标角色使用下一张【杀】声明牌名时产生影响，将此【杀】的效果由“造成1点伤害”改为“造成2点伤害”。",
+      "source": "index.html"
+    },
+    {
+      "title": "铁索连环",
+      "name": "铁索连环",
+      "nameEn": null,
+      "names": [
+        "铁索连环"
+      ],
+      "category": "锦囊牌",
+      "categoryEn": null,
+      "subtype": "非延时",
+      "subtypeEn": null,
+      "packs": [
+        "军",
+        "国标"
+      ],
+      "packNames": [
+        "军争篇",
+        "国战标准版"
+      ],
+      "packsEn": [],
+      "countsByPack": {
+        "军": 6,
+        "国标": 3
+      },
+      "countsByPackEn": {},
+      "mainCount": 6,
+      "attackRange": null,
+      "versions": [
+        {
+          "code": null,
+          "name": "铁索连环",
+          "category": "锦囊牌",
+          "subtype": "非延时",
+          "pack": "军",
+          "packName": "军争篇",
+          "count": 6,
+          "suitCount": 6,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "J",
+                "Q"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♣",
+              "ranks": [
+                "10",
+                "J",
+                "Q",
+                "K"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(J/Q) ♣(10/J/Q/K)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "铁索连环",
+          "category": "锦囊牌",
+          "subtype": "非延时",
+          "pack": "国标",
+          "packName": "国战标准版",
+          "count": 3,
+          "suitCount": 3,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "Q"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♣",
+              "ranks": [
+                "Q",
+                "K"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(Q) ♣(Q/K)",
+          "lang": "zh"
+        }
+      ],
+      "descriptions": {
+        "标准": "出牌阶段，对一至两名角色使用。目标角色选择一项：1.横置武将牌；2.重置武将牌。\n◆武将牌已横置的角色处于“连环状态”。\n◆你可以重铸此牌。",
+        "国战": "出牌阶段，对一至两名角色使用。目标角色选择一项：1.横置副将的武将牌；2.重置副将的武将牌。\n◆副将的武将牌已横置的角色处于“连环状态”。\n◆你可以重铸此牌。"
+      },
+      "english": null,
+      "tags": [
+        "锦囊牌"
+      ],
+      "raw": "|!类别|!子类|!名称|!所属包|!小计|!花色|\n| 锦囊牌 | 非延时 | 铁索连环 | 军 | 6 |♠(J/Q) ♣(10/J/Q/K)|\n|~| 非延时 | 铁索连环 | 国标 | 3 |♠(Q) ♣(Q/K)|\n!游戏牌描述\n!!标准\n出牌阶段，对一至两名角色使用。目标角色选择一项：1.横置武将牌；2.重置武将牌。\n>◆武将牌已横置的角色处于“连环状态”。\n\n>◆你可以重铸此牌。\n!!国战\n出牌阶段，对一至两名角色使用。目标角色选择一项：1.横置副将的武将牌；2.重置副将的武将牌。\n>◆副将的武将牌已横置的角色处于“连环状态”。\n\n>◆你可以重铸此牌。",
+      "source": "index.html"
+    },
+    {
+      "title": "银月枪",
+      "name": "银月枪",
+      "nameEn": null,
+      "names": [
+        "银月枪"
+      ],
+      "category": "装备牌",
+      "categoryEn": null,
+      "subtype": "武器",
+      "subtypeEn": null,
+      "packs": [
+        "SP"
+      ],
+      "packNames": [
+        "SP"
+      ],
+      "packsEn": [],
+      "countsByPack": {
+        "SP": 1
+      },
+      "countsByPackEn": {},
+      "mainCount": 1,
+      "attackRange": 3,
+      "versions": [
+        {
+          "code": null,
+          "name": "银月枪",
+          "category": "装备牌",
+          "subtype": "武器",
+          "pack": "SP",
+          "packName": "SP",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♦",
+              "ranks": [
+                "Q"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♦(Q)",
+          "lang": "zh"
+        }
+      ],
+      "descriptions": {
+        "标准": "每当你于回合外使用或打出黑色手牌时，你可以请求你攻击范围内的一名角色打出【闪】，若该角色未如此做，你对其造成1点伤害。\n（攻击范围：3）"
+      },
+      "english": null,
+      "tags": [
+        "装备牌"
+      ],
+      "raw": "|!类别|!子类|!名称|!所属包|!小计|!花色|\n| 装备牌 | 武器 | 银月枪 | SP | 1 |@@color:red;♦@@(Q)|\n!游戏牌描述\n!!标准\n每当你于回合外使用或打出黑色手牌时，你可以请求你攻击范围内的一名角色打出【闪】，若该角色未如此做，你对其造成1点伤害。\n（攻击范围：3）",
+      "source": "index.html"
+    },
+    {
+      "title": "闪",
+      "name": "闪",
+      "nameEn": "Dodge",
+      "names": [
+        "闪"
+      ],
+      "category": "基本牌",
+      "categoryEn": "Basic",
+      "subtype": "闪",
+      "subtypeEn": "Dodge",
+      "packs": [
+        "标",
+        "军",
+        "国标",
+        "3v3",
+        "1v1"
+      ],
+      "packNames": [
+        "标准版",
+        "军争篇",
+        "国战标准版",
+        "3v3",
+        "1v1"
+      ],
+      "packsEn": [
+        "S"
+      ],
+      "countsByPack": {
+        "标": 15,
+        "军": 9,
+        "国标": 14,
+        "3v3": 15,
+        "1v1": 8
+      },
+      "countsByPackEn": {
+        "S": 15
+      },
+      "mainCount": 15,
+      "attackRange": null,
+      "versions": [
+        {
+          "code": null,
+          "name": "闪",
+          "category": "基本牌",
+          "subtype": "闪",
+          "pack": "标",
+          "packName": "标准版",
+          "count": 15,
+          "suitCount": 15,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♥",
+              "ranks": [
+                "2",
+                "2",
+                "K"
+              ],
+              "color": "红"
+            },
+            {
+              "suit": "♦",
+              "ranks": [
+                "2",
+                "2",
+                "3",
+                "4",
+                "5",
+                "6",
+                "7",
+                "8",
+                "9",
+                "10",
+                "J",
+                "J"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♥(2/2/K) ♦(2/2/3/4/5/6/7/8/9/10/J/J)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "闪",
+          "category": "基本牌",
+          "subtype": "闪",
+          "pack": "军",
+          "packName": "军争篇",
+          "count": 9,
+          "suitCount": 9,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♥",
+              "ranks": [
+                "8",
+                "9",
+                "J",
+                "K"
+              ],
+              "color": "红"
+            },
+            {
+              "suit": "♦",
+              "ranks": [
+                "6",
+                "7",
+                "8",
+                "10",
+                "J"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♥(8/9/J/K) ♦(6/7/8/10/J)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "闪",
+          "category": "基本牌",
+          "subtype": "闪",
+          "pack": "国标",
+          "packName": "国战标准版",
+          "count": 14,
+          "suitCount": 14,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♥",
+              "ranks": [
+                "2",
+                "J",
+                "K"
+              ],
+              "color": "红"
+            },
+            {
+              "suit": "♦",
+              "ranks": [
+                "2",
+                "3",
+                "6",
+                "7",
+                "7",
+                "8",
+                "8",
+                "9",
+                "10",
+                "J",
+                "K"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♥(2/J/K) ♦(2/3/6/7/7/8/8/9/10/J/K)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "闪",
+          "category": "基本牌",
+          "subtype": "闪",
+          "pack": "3v3",
+          "packName": "3v3",
+          "count": 15,
+          "suitCount": 15,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♥",
+              "ranks": [
+                "2",
+                "2",
+                "K"
+              ],
+              "color": "红"
+            },
+            {
+              "suit": "♦",
+              "ranks": [
+                "2",
+                "2",
+                "3",
+                "4",
+                "5",
+                "6",
+                "7",
+                "8",
+                "9",
+                "10",
+                "J",
+                "J"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♥(2/2/K) ♦(2/2/3/4/5/6/7/8/9/10/J/J)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "闪",
+          "category": "基本牌",
+          "subtype": "闪",
+          "pack": "1v1",
+          "packName": "1v1",
+          "count": 8,
+          "suitCount": 8,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♥",
+              "ranks": [
+                "2",
+                "5"
+              ],
+              "color": "红"
+            },
+            {
+              "suit": "♦",
+              "ranks": [
+                "2",
+                "3",
+                "7",
+                "8",
+                "10",
+                "J"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♥(2/5) ♦(2/3/7/8/10/J)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "Dodge",
+          "category": "Basic",
+          "subtype": "Dodge",
+          "pack": "S",
+          "packName": "英文版（Standard）",
+          "count": 15,
+          "suitCount": 15,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♥",
+              "ranks": [
+                "2",
+                "2",
+                "K"
+              ],
+              "color": "红"
+            },
+            {
+              "suit": "♦",
+              "ranks": [
+                "2",
+                "2",
+                "3",
+                "4",
+                "5",
+                "6",
+                "7",
+                "8",
+                "9",
+                "10",
+                "J",
+                "J"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♥(2/2/K) ♦(2/2/3/4/5/6/7/8/9/10/J/J)",
+          "lang": "en"
+        }
+      ],
+      "descriptions": {
+        "标准 & 国战 & 3v3 & 1v1": "每当以你为目标的【杀】生效前，对此【杀】使用。抵消此【杀】。"
+      },
+      "english": "Respond to a \"Strike\" that is targeting you\nTarget: Hero targeting you with a \"Strike\"\nEffect: Negate the effect of \"Strike\" targeting you.",
+      "tags": [
+        "基本牌"
+      ],
+      "raw": "|!类别|!子类|!名称|!所属包|!小计|!花色|\n| 基本牌 | 闪 | 闪 | 标 | 15 |@@color:red;♥@@(2/2/K) @@color:red;♦@@(2/2/3/4/5/6/7/8/9/10/J/J)|\n|~|~|~| 军 | 9 |@@color:red;♥@@(8/9/J/K) @@color:red;♦@@(6/7/8/10/J)|\n|~| 闪 | 闪 | 国标 | 14 |@@color:red;♥@@(2/J/K) @@color:red;♦@@(2/3/6/7/7/8/8/9/10/J/K)|\n|~| 闪 | 闪 | 3v3 | 15 | @@color:red;♥@@(2/2/K) @@color:red;♦@@(2/2/3/4/5/6/7/8/9/10/J/J)|\n|~| 闪 | 闪 | 1v1 | 8 |@@color:red;♥@@(2/5) @@color:red;♦@@(2/3/7/8/10/J)|\n| Basic | Dodge | Dodge | S | 15 |@@color:red;♥@@(2/2/K) @@color:red;♦@@(2/2/3/4/5/6/7/8/9/10/J/J)|\n!游戏牌描述\n!!标准 & 国战 & 3v3 & 1v1\n每当以你为目标的【杀】生效前，对此【杀】使用。抵消此【杀】。\n!!English\nRespond to a \"Strike\" that is targeting you\nTarget: Hero targeting you with a \"Strike\"\nEffect: Negate the effect of \"Strike\" targeting you. ",
+      "source": "index.html"
+    },
+    {
+      "title": "闪电",
+      "name": "闪电",
+      "nameEn": "Lightning",
+      "names": [
+        "闪电"
+      ],
+      "category": "锦囊牌",
+      "categoryEn": "Scroll",
+      "subtype": "延时",
+      "subtypeEn": "Delayed",
+      "packs": [
+        "标",
+        "EX",
+        "国标"
+      ],
+      "packNames": [
+        "标准版",
+        "EX",
+        "国战标准版"
+      ],
+      "packsEn": [
+        "S",
+        "EX"
+      ],
+      "countsByPack": {
+        "标": 1,
+        "EX": 1,
+        "国标": 1
+      },
+      "countsByPackEn": {
+        "S": 1,
+        "EX": 1
+      },
+      "mainCount": 1,
+      "attackRange": null,
+      "versions": [
+        {
+          "code": null,
+          "name": "闪电",
+          "category": "锦囊牌",
+          "subtype": "延时",
+          "pack": "标",
+          "packName": "标准版",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "A"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(A)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "闪电",
+          "category": "锦囊牌",
+          "subtype": "延时",
+          "pack": "EX",
+          "packName": "EX",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♥",
+              "ranks": [
+                "Q"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♥(Q)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "闪电",
+          "category": "锦囊牌",
+          "subtype": "延时",
+          "pack": "国标",
+          "packName": "国战标准版",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "A"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(A)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "Lightning",
+          "category": "Scroll",
+          "subtype": "Delayed",
+          "pack": "S",
+          "packName": "英文版（Standard）",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "A"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(A)",
+          "lang": "en"
+        },
+        {
+          "code": null,
+          "name": "Lightning",
+          "category": "Scroll",
+          "subtype": "Delayed",
+          "pack": "EX",
+          "packName": "EX",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♥",
+              "ranks": [
+                "Q"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♥(Q)",
+          "lang": "en"
+        }
+      ],
+      "descriptions": {
+        "标准 & 国战": "出牌阶段，对你使用。目标角色进行判定，若结果为黑桃2~9，该角色受到3点没有来源的雷电伤害，然后将【闪电】置入弃牌堆。\n◆【闪电】在使用结算结束后移动的目标区域由弃牌堆改为下一个合法目标的判定区。"
+      },
+      "english": "Play Phase\nTarget: Yourself\nEffect: During affected Hero's judgment phase, reveal the top card of the deck; if it is a ♠ from 2 to 9, that Hero receives 3 points of lightning damage. Otherwise the \"Lightning\" card's target keeps changing until it is discarded into the discard pile. If \"Lightning\" activation is negated, it moves to the judgment field of the next target.",
+      "tags": [
+        "锦囊牌"
+      ],
+      "raw": "|!类别|!子类|!名称|!所属包|!小计|!花色|\n| 锦囊牌 | 延时 | 闪电 | 标 | 1 |♠(A)|\n|~|~|~| EX | 1 |@@color:red;♥@@(Q)|\n|~| 延时 | 闪电 | 国标 | 1 |♠(A)|\n| Scroll | Delayed | Lightning | S | 1 |♠(A)|\n|~|~|~| EX | 1 |@@color:red;♥@@(Q)|\n!游戏牌描述\n!!标准 & 国战\n出牌阶段，对你使用。目标角色进行判定，若结果为黑桃2~9，该角色受到3点没有来源的雷电伤害，然后将【闪电】置入弃牌堆。\n>◆【闪电】在使用结算结束后移动的目标区域由弃牌堆改为下一个合法目标的判定区。\n!!English\nPlay Phase\nTarget: Yourself\nEffect: During affected Hero's judgment phase, reveal the top card of the deck; if it is a ♠ from 2 to 9, that Hero receives 3 points of lightning damage. Otherwise the \"Lightning\" card's target keeps changing until it is discarded into the discard pile. If \"Lightning\" activation is negated, it moves to the judgment field of the next target.",
+      "source": "index.html"
+    },
+    {
+      "title": "雌雄双股剑",
+      "name": "雌雄双股剑",
+      "nameEn": "Yin-Yang Swords",
+      "names": [
+        "雌雄双股剑"
+      ],
+      "category": "装备牌",
+      "categoryEn": "Equipment",
+      "subtype": "武器",
+      "subtypeEn": "Weapon",
+      "packs": [
+        "标",
+        "国标",
+        "3v3"
+      ],
+      "packNames": [
+        "标准版",
+        "国战标准版",
+        "3v3"
+      ],
+      "packsEn": [
+        "S"
+      ],
+      "countsByPack": {
+        "标": 1,
+        "国标": 1,
+        "3v3": 1
+      },
+      "countsByPackEn": {
+        "S": 1
+      },
+      "mainCount": 1,
+      "attackRange": 2,
+      "versions": [
+        {
+          "code": null,
+          "name": "雌雄双股剑",
+          "category": "装备牌",
+          "subtype": "武器",
+          "pack": "标",
+          "packName": "标准版",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "2"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(2)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "雌雄双股剑",
+          "category": "装备牌",
+          "subtype": "武器",
+          "pack": "国标",
+          "packName": "国战标准版",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "2"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(2)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "雌雄双股剑",
+          "category": "装备牌",
+          "subtype": "武器",
+          "pack": "3v3",
+          "packName": "3v3",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "2"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(2)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "Yin-Yang Swords",
+          "category": "Equipment",
+          "subtype": "Weapon",
+          "pack": "S",
+          "packName": "英文版（Standard）",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "2"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(2)",
+          "lang": "en"
+        }
+      ],
+      "descriptions": {
+        "标准 & 国战 & 3v3": "每当你使用【杀】指定一名异性角色为目标后，你可以令该角色选择一项：1.弃置一张手牌；2.令你摸一张牌。\n（攻击范围：2）"
+      },
+      "english": "Play Phase\nWhen Striking a Hero of the opposite gender, target Hero must choose to discard a hand card or let you draw a card before that \"Strike\" resolves.\n(Attack Range: 2)",
+      "tags": [
+        "装备牌"
+      ],
+      "raw": "|!类别|!子类|!名称|!所属包|!小计|!花色|\n| 装备牌 | 武器 | 雌雄双股剑 | 标 | 1 |♠(2)|\n|~| 武器 | 雌雄双股剑 | 国标 | 1 |♠(2)|\n|~| 武器 | 雌雄双股剑 | 3v3 | 1 |♠(2)|\n| Equipment | Weapon | ~Yin-Yang Swords | S | 1 |♠(2)|\n!游戏牌描述\n!!标准 & 国战 & 3v3\n每当你使用【杀】指定一名异性角色为目标后，你可以令该角色选择一项：1.弃置一张手牌；2.令你摸一张牌。\n（攻击范围：2）\n!!English\nPlay Phase\nWhen Striking a Hero of the opposite gender, target Hero must choose to discard a hand card or let you draw a card before that \"Strike\" resolves.\n(Attack Range: 2)",
+      "source": "index.html"
+    },
+    {
+      "title": "青釭剑",
+      "name": "青釭剑",
+      "nameEn": "Black Pommel",
+      "names": [
+        "青釭剑"
+      ],
+      "category": "装备牌",
+      "categoryEn": "Equipment",
+      "subtype": "武器",
+      "subtypeEn": "Weapon",
+      "packs": [
+        "标",
+        "国标",
+        "3v3",
+        "1v1"
+      ],
+      "packNames": [
+        "标准版",
+        "国战标准版",
+        "3v3",
+        "1v1"
+      ],
+      "packsEn": [
+        "S"
+      ],
+      "countsByPack": {
+        "标": 1,
+        "国标": 1,
+        "3v3": 1,
+        "1v1": 1
+      },
+      "countsByPackEn": {
+        "S": 1
+      },
+      "mainCount": 1,
+      "attackRange": 2,
+      "versions": [
+        {
+          "code": null,
+          "name": "青釭剑",
+          "category": "装备牌",
+          "subtype": "武器",
+          "pack": "标",
+          "packName": "标准版",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "6"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(6)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "青釭剑",
+          "category": "装备牌",
+          "subtype": "武器",
+          "pack": "国标",
+          "packName": "国战标准版",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "6"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(6)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "青釭剑",
+          "category": "装备牌",
+          "subtype": "武器",
+          "pack": "3v3",
+          "packName": "3v3",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "6"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(6)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "青釭剑",
+          "category": "装备牌",
+          "subtype": "武器",
+          "pack": "1v1",
+          "packName": "1v1",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "6"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(6)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "Black Pommel",
+          "category": "Equipment",
+          "subtype": "Weapon",
+          "pack": "S",
+          "packName": "英文版（Standard）",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "6"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(6)",
+          "lang": "en"
+        }
+      ],
+      "descriptions": {
+        "标准 & 国战 & 3v3": "锁定技。每当你使用【杀】指定一个目标后，你于此【杀】结算完毕之前无视其防具。\n（攻击范围：2）",
+        "1v1": "锁定技。每当你使用【杀】指定目标后，你于此【杀】结算完毕之前无视对手的防具。\n（攻击范围：2）"
+      },
+      "english": "Play Phase\nYour \"Strike\" ignores the Effect of target's Armor\n(Attack Range: 2)",
+      "tags": [
+        "装备牌"
+      ],
+      "raw": "|!类别|!子类|!名称|!所属包|!小计|!花色|\n| 装备牌 | 武器 | 青釭剑 | 标 | 1 |♠(6)|\n|~| 武器 | 青釭剑 | 国标 | 1 |♠(6)|\n|~| 武器 | 青釭剑 | 3v3 | 1 |♠(6)|\n|~| 武器 | 青釭剑 | 1v1 | 1 |♠(6)|\n| Equipment | Weapon | Black Pommel | S | 1 |♠(6)|\n!游戏牌描述\n!!标准 & 国战 & 3v3\n''锁定技''。每当你使用【杀】指定一个目标后，你于此【杀】结算完毕之前无视其防具。\n（攻击范围：2）\n!!1v1\n''锁定技''。每当你使用【杀】指定目标后，你于此【杀】结算完毕之前无视对手的防具。\n（攻击范围：2）\n!!English\nPlay Phase\nYour \"Strike\" ignores the Effect of target's Armor\n(Attack Range: 2)",
+      "source": "index.html"
+    },
+    {
+      "title": "青龙偃月刀",
+      "name": "青龙偃月刀",
+      "nameEn": "Green Dragon Crescent Blade",
+      "names": [
+        "青龙偃月刀"
+      ],
+      "category": "装备牌",
+      "categoryEn": "Equipment",
+      "subtype": "武器",
+      "subtypeEn": "Weapon",
+      "packs": [
+        "标",
+        "3v3"
+      ],
+      "packNames": [
+        "标准版",
+        "3v3"
+      ],
+      "packsEn": [
+        "S"
+      ],
+      "countsByPack": {
+        "标": 1,
+        "3v3": 1
+      },
+      "countsByPackEn": {
+        "S": 1
+      },
+      "mainCount": 1,
+      "attackRange": 3,
+      "versions": [
+        {
+          "code": null,
+          "name": "青龙偃月刀",
+          "category": "装备牌",
+          "subtype": "武器",
+          "pack": "标",
+          "packName": "标准版",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "5"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(5)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "青龙偃月刀",
+          "category": "装备牌",
+          "subtype": "武器",
+          "pack": "3v3",
+          "packName": "3v3",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "5"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(5)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "Green Dragon Crescent Blade",
+          "category": "Equipment",
+          "subtype": "Weapon",
+          "pack": "S",
+          "packName": "英文版（Standard）",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "5"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(5)",
+          "lang": "en"
+        }
+      ],
+      "descriptions": {
+        "标准 & 3v3": "每当你使用的【杀】被抵消时，你可以对目标角色使用【杀】（无距离限制）。\n（攻击范围：3）"
+      },
+      "english": "You may use another \"Strike\" on the target who \"Dodged\" your last \"Strike\".\n(Attack Range: 3)",
+      "tags": [
+        "装备牌"
+      ],
+      "raw": "|!类别|!子类|!名称|!所属包|!小计|!花色|\n| 装备牌 | 武器 | 青龙偃月刀 | 标 | 1 |♠(5)|\n|~| 武器 | 青龙偃月刀 | 3v3 | 1 |♠(5)|\n| Equipment | Weapon | Green Dragon Crescent Blade | S | 1 |♠(5)|\n!游戏牌描述\n!!标准 & 3v3\n每当你使用的【杀】被抵消时，你可以对目标角色使用【杀】（无距离限制）。\n（攻击范围：3）\n!!English\nYou may use another \"Strike\" on the target who \"Dodged\" your last \"Strike\".\n(Attack Range: 3)",
+      "source": "index.html"
+    },
+    {
+      "title": "顺手牵羊",
+      "name": "顺手牵羊",
+      "nameEn": "Snatch",
+      "names": [
+        "顺手牵羊"
+      ],
+      "category": "锦囊牌",
+      "categoryEn": "Scroll",
+      "subtype": "非延时",
+      "subtypeEn": "Undelayed",
+      "packs": [
+        "标",
+        "国标",
+        "3v3",
+        "1v1"
+      ],
+      "packNames": [
+        "标准版",
+        "国战标准版",
+        "3v3",
+        "1v1"
+      ],
+      "packsEn": [
+        "S"
+      ],
+      "countsByPack": {
+        "标": 5,
+        "国标": 3,
+        "3v3": 5,
+        "1v1": 2
+      },
+      "countsByPackEn": {
+        "S": 5
+      },
+      "mainCount": 5,
+      "attackRange": null,
+      "versions": [
+        {
+          "code": null,
+          "name": "顺手牵羊",
+          "category": "锦囊牌",
+          "subtype": "非延时",
+          "pack": "标",
+          "packName": "标准版",
+          "count": 5,
+          "suitCount": 5,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "3",
+                "4",
+                "J"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♦",
+              "ranks": [
+                "3",
+                "4"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♠(3/4/J) ♦(3/4)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "顺手牵羊",
+          "category": "锦囊牌",
+          "subtype": "非延时",
+          "pack": "国标",
+          "packName": "国战标准版",
+          "count": 3,
+          "suitCount": 3,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "3",
+                "4"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♦",
+              "ranks": [
+                "3"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♠(3/4) ♦(3)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "顺手牵羊",
+          "category": "锦囊牌",
+          "subtype": "非延时",
+          "pack": "3v3",
+          "packName": "3v3",
+          "count": 5,
+          "suitCount": 5,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "3",
+                "4",
+                "J"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♦",
+              "ranks": [
+                "3",
+                "4"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♠(3/4/J) ♦(3/4)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "顺手牵羊",
+          "category": "锦囊牌",
+          "subtype": "非延时",
+          "pack": "1v1",
+          "packName": "1v1",
+          "count": 2,
+          "suitCount": 2,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "4"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♦",
+              "ranks": [
+                "4"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♠(4) ♦(4)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "Snatch",
+          "category": "Scroll",
+          "subtype": "Undelayed",
+          "pack": "S",
+          "packName": "英文版（Standard）",
+          "count": 5,
+          "suitCount": 5,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "3",
+                "4",
+                "J"
+              ],
+              "color": "黑"
+            },
+            {
+              "suit": "♦",
+              "ranks": [
+                "3",
+                "4"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♠(3/4/J) ♦(3/4)",
+          "lang": "en"
+        }
+      ],
+      "descriptions": {
+        "标准 & 国战 & 3v3": "出牌阶段，对距离为1且区域里有牌的一名角色使用。你获得目标角色区域里的一张牌。",
+        "1v1": "出牌阶段，对有牌的对手使用。你获得目标角色的一张牌。"
+      },
+      "english": "Play Phase\nTarget: Another Hero within one range with card in his/her fields (Hand, Equipment, Judgment)\nEffect: Take any one card from target's fields (Hand, Equipment, Judgment).",
+      "tags": [
+        "锦囊牌"
+      ],
+      "raw": "|!类别|!子类|!名称|!所属包|!小计|!花色|\n| 锦囊牌 | 非延时 | 顺手牵羊 | 标 | 5 |♠(3/4/J) @@color:red;♦@@(3/4)|\n|~| 非延时 | 顺手牵羊 | 国标 | 3 |♠(3/4) @@color:red;♦@@(3)|\n|~| 非延时 | 顺手牵羊 | 3v3 | 5 |♠(3/4/J) @@color:red;♦@@(3/4)|\n|~| 非延时 | 顺手牵羊 | 1v1 | 2 |♠(4) @@color:red;♦@@(4)|\n| Scroll | Undelayed | Snatch | S | 5 |♠(3/4/J) @@color:red;♦@@(3/4)|\n!游戏牌描述\n!!标准 & 国战 & 3v3\n出牌阶段，对距离为1且区域里有牌的一名角色使用。你获得目标角色区域里的一张牌。\n!!1v1\n出牌阶段，对有牌的对手使用。你获得目标角色的一张牌。\n!!English\nPlay Phase\nTarget: Another Hero within one range with card in his/her fields (Hand, Equipment, Judgment)\nEffect: Take any one card from target's fields (Hand, Equipment, Judgment).",
+      "source": "index.html"
+    },
+    {
+      "title": "飞龙夺凤",
+      "name": "飞龙夺凤",
+      "nameEn": null,
+      "names": [
+        "飞龙夺凤"
+      ],
+      "category": "装备牌",
+      "categoryEn": null,
+      "subtype": "武器",
+      "subtypeEn": null,
+      "packs": [
+        "国阵"
+      ],
+      "packNames": [
+        "国战阵包"
+      ],
+      "packsEn": [],
+      "countsByPack": {
+        "国阵": 1
+      },
+      "countsByPackEn": {},
+      "mainCount": 1,
+      "attackRange": 2,
+      "versions": [
+        {
+          "code": null,
+          "name": "飞龙夺凤",
+          "category": "装备牌",
+          "subtype": "武器",
+          "pack": "国阵",
+          "packName": "国战阵包",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♠",
+              "ranks": [
+                "2"
+              ],
+              "color": "黑"
+            }
+          ],
+          "rawSuit": "♠(2)",
+          "lang": "zh"
+        }
+      ],
+      "descriptions": {
+        "国战": "每当你使用【杀】指定一个目标后，你可以令其弃置一张牌；每当你使用【杀】杀死一名角色后，若你的势力是角色最少的势力，你可以请求该角色的使用者从游戏外的武将牌中选择一张与你势力相同的武将牌重新加入游戏。\n（攻击范围：2）\n◆若你杀死的角色的使用者重新加入游戏，其新角色位置与原角色相同，主将牌为其选择的武将牌，副将牌为士兵牌，体力上限为原角色的体力上限，体力值为2点，摸一张牌作为起始手牌。\n◆【飞龙夺凤】不能独立加入牌组，须替换黑桃2的【雌雄双股剑】。"
+      },
+      "english": null,
+      "tags": [
+        "装备牌"
+      ],
+      "raw": "|!类别|!子类|!名称|!所属包|!小计|!花色|\n| 装备牌 | 武器 | 飞龙夺凤 | 国阵 | 1 |♠(2)|\n!游戏牌描述\n!!国战\n每当你使用【杀】指定一个目标后，你可以令其弃置一张牌；每当你使用【杀】杀死一名角色后，若你的势力是角色最少的势力，你可以请求该角色的使用者从游戏外的武将牌中选择一张与你势力相同的武将牌重新加入游戏。\n（攻击范围：2）\n>◆若你杀死的角色的使用者重新加入游戏，其新角色位置与原角色相同，主将牌为其选择的武将牌，副将牌为士兵牌，体力上限为原角色的体力上限，体力值为2点，摸一张牌作为起始手牌。\n\n>◆【飞龙夺凤】不能独立加入牌组，须替换黑桃2的【雌雄双股剑】。",
+      "source": "index.html"
+    },
+    {
+      "title": "麒麟弓",
+      "name": "麒麟弓",
+      "nameEn": "Qilin Bow",
+      "names": [
+        "麒麟弓"
+      ],
+      "category": "装备牌",
+      "categoryEn": "Equipment",
+      "subtype": "武器",
+      "subtypeEn": "Weapon",
+      "packs": [
+        "标",
+        "国标",
+        "3v3"
+      ],
+      "packNames": [
+        "标准版",
+        "国战标准版",
+        "3v3"
+      ],
+      "packsEn": [
+        "S"
+      ],
+      "countsByPack": {
+        "标": 1,
+        "国标": 1,
+        "3v3": 1
+      },
+      "countsByPackEn": {
+        "S": 1
+      },
+      "mainCount": 1,
+      "attackRange": 5,
+      "versions": [
+        {
+          "code": null,
+          "name": "麒麟弓",
+          "category": "装备牌",
+          "subtype": "武器",
+          "pack": "标",
+          "packName": "标准版",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♥",
+              "ranks": [
+                "5"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♥(5)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "麒麟弓",
+          "category": "装备牌",
+          "subtype": "武器",
+          "pack": "国标",
+          "packName": "国战标准版",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♥",
+              "ranks": [
+                "5"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♥(5)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "麒麟弓",
+          "category": "装备牌",
+          "subtype": "武器",
+          "pack": "3v3",
+          "packName": "3v3",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♥",
+              "ranks": [
+                "5"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♥(5)",
+          "lang": "zh"
+        },
+        {
+          "code": null,
+          "name": "Qilin Bow",
+          "category": "Equipment",
+          "subtype": "Weapon",
+          "pack": "S",
+          "packName": "英文版（Standard）",
+          "count": 1,
+          "suitCount": 1,
+          "countMatchesSuits": true,
+          "cards": [
+            {
+              "suit": "♥",
+              "ranks": [
+                "5"
+              ],
+              "color": "红"
+            }
+          ],
+          "rawSuit": "♥(5)",
+          "lang": "en"
+        }
+      ],
+      "descriptions": {
+        "标准 & 国战 & 3v3": "每当你使用【杀】对目标角色造成伤害时，你可以弃置其装备区里的一张坐骑牌。\n（攻击范围：5）"
+      },
+      "english": "When your \"Strike\" deals damage to the target, you can eliminate one equipped mount card of your choice from the target.\n(Attack Range: 5)",
+      "tags": [
+        "装备牌"
+      ],
+      "raw": "|!类别|!子类|!名称|!所属包|!小计|!花色|\n| 装备牌 | 武器 | 麒麟弓 | 标 | 1 |@@color:red;♥@@(5)|\n|~| 武器 | 麒麟弓 | 国标 | 1 |@@color:red;♥@@(5)|\n|~| 武器 | 麒麟弓 | 3v3 | 1 |@@color:red;♥@@(5)|\n| Equipment | Weapon | Qilin Bow | S | 1 |@@color:red;♥@@(5)|\n!游戏牌描述\n!!标准 & 国战 & 3v3\n每当你使用【杀】对目标角色造成伤害时，你可以弃置其装备区里的一张坐骑牌。\n（攻击范围：5）\n!!English\nWhen your \"Strike\" deals damage to the target, you can eliminate one equipped mount card of your choice from the target.\n(Attack Range: 5)",
+      "source": "index.html"
+    },
+    {
+      "title": "黄巾天兵符",
+      "name": "黄巾天兵符",
+      "nameEn": null,
+      "names": [
+        "黄巾天兵符"
+      ],
+      "category": "标志牌",
+      "categoryEn": null,
+      "subtype": null,
+      "subtypeEn": null,
+      "packs": [],
+      "packNames": [],
+      "packsEn": [],
+      "countsByPack": {},
+      "countsByPackEn": {},
+      "mainCount": null,
+      "versions": [
+        {
+          "code": "G.EMA 002",
+          "name": "黄巾天兵符",
+          "category": "标志牌",
+          "subtype": null,
+          "pack": null,
+          "packName": null,
+          "count": null,
+          "suitCount": 0,
+          "countMatchesSuits": null,
+          "cards": [],
+          "rawSuit": null,
+          "lang": "zh"
+        }
+      ],
+      "descriptions": {
+        "默认": "你可以令用到“群势力角色的数量”的条件或效果中的此数值+X（X为不大于“天兵”数量的正整数）；\n每当你失去体力前，你可以将之改为将一张“天兵”置入弃牌堆；\n与你势力相同的角色可以将一张“天兵”当【杀】使用或打出。\n◆【黄巾天兵符】视为君【张角】的武将技能。\n◆【黄巾天兵符①】的发动时机有：\n1.每当于你使用的技能中判断用到群势力角色的数量的条件前。\n例如：全场有一名群势力角色和一名魏势力角色，“黄巾天兵符”上有一张“天兵”，已受伤的君张角-马腾的出牌阶段，其发动【雄异】，在其摸三张牌之后，其须判断群势力是否为角色数最少的势力。此时其可以发动【黄巾天兵符①】令用于判断的群势力角色的数量+1（即将之改为2），不满足群势力为角色数最少的势力的条件，其不执行回复1点体力的效果。\n2.每当于你使用的技能中执行用到群势力角色的数量的效果前。\n例如：全场有三名群势力角色，“黄巾天兵符”上有三张“天兵”，君张角的摸牌阶段开始时，其发动【悟心】，当其执行观看牌堆顶的三张牌的效果前，其可以发动【黄巾天兵符①】令此效果中的群势力角色的数量+1或+2或+3，即将此效果改为观看牌堆顶的四至六张牌。"
+      },
+      "english": null,
+      "tags": [
+        "标志牌"
+      ],
+      "raw": "|!编号|!名称|\n| G.EMA 002 | [[黄巾天兵符]] |\n!标志描述\n你可以令用到“群势力角色的数量”的条件或效果中的此数值+X（X为不大于“天兵”数量的正整数）；\n每当你失去体力前，你可以将之改为将一张“天兵”置入弃牌堆；\n与你势力相同的角色可以将一张“天兵”当【杀】使用或打出。\n>◆【黄巾天兵符】视为君【张角】的武将技能。\n\n>◆【黄巾天兵符①】的发动时机有：\n>>1.每当于你使用的技能中判断用到群势力角色的数量的条件前。\n>>\n>>例如：全场有一名群势力角色和一名魏势力角色，“黄巾天兵符”上有一张“天兵”，已受伤的君张角-马腾的出牌阶段，其发动【雄异】，在其摸三张牌之后，其须判断群势力是否为角色数最少的势力。此时其可以发动【黄巾天兵符①】令用于判断的群势力角色的数量+1（即将之改为2），不满足群势力为角色数最少的势力的条件，其不执行回复1点体力的效果。\n>\n>>2.每当于你使用的技能中执行用到群势力角色的数量的效果前。\n>>\n>>例如：全场有三名群势力角色，“黄巾天兵符”上有三张“天兵”，君张角的摸牌阶段开始时，其发动【悟心】，当其执行观看牌堆顶的三张牌的效果前，其可以发动【黄巾天兵符①】令此效果中的群势力角色的数量+1或+2或+3，即将此效果改为观看牌堆顶的四至六张牌。",
+      "source": "index.html"
+    }
+  ]
+}
