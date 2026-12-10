@@ -1,0 +1,173 @@
+/* ===== 书页配色的示意图样式（明暗两套） ===== */
+:root {
+  --sgs-fig-fill: #f3e7cf;
+  --sgs-fig-line: #8c4a3c;
+  --sgs-fig-cluster: #f7efe0;
+  --sgs-fig-cluster-border: #c9ab84;
+  --sgs-fig-text: #3a2b26;
+  --sgs-fig-arrow: #3f8f5f;
+  --sgs-fig-chain: #c26a2a;
+  --sgs-fig-fire: #2b2320;
+}
+
+.dark {
+  --sgs-fig-fill: #332b25;
+  --sgs-fig-line: #c69a7e;
+  --sgs-fig-cluster: #29231e;
+  --sgs-fig-cluster-border: #6b5342;
+  --sgs-fig-text: #e8ded0;
+  --sgs-fig-arrow: #63b985;
+  --sgs-fig-chain: #e0904a;
+  --sgs-fig-fire: #d8cbb8;
+}
+
+/* ===== 手绘 SVG 示意图（座位环、3V3 摆放） ===== */
+.sgs-figure {
+  display: block;
+  margin: 24px auto;
+  max-width: 560px;
+  color: var(--vp-c-text-1);
+}
+
+.sgs-figure svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.sgs-figure .seat-label,
+.sgs-figure .card-label,
+.sgs-figure .axis-label {
+  font-family: var(--vp-font-family-base);
+  fill: currentColor;
+}
+
+.sgs-figure .table-fill {
+  fill: #2b2320;
+}
+
+.sgs-figure .table-label {
+  fill: #f4ece0;
+  font-family: var(--vp-font-family-base);
+}
+
+.sgs-figure .seat-body,
+.sgs-figure .seat-head {
+  fill: currentColor;
+  opacity: 0.82;
+}
+
+.sgs-figure .seat-letter {
+  fill: var(--vp-c-bg);
+  font-family: var(--vp-font-family-base);
+  font-weight: 600;
+}
+
+.sgs-figure .arrow {
+  stroke: var(--sgs-fig-arrow);
+  stroke-width: 2;
+  fill: none;
+}
+
+.sgs-figure .arrow-head {
+  fill: var(--sgs-fig-arrow);
+  stroke: none;
+}
+
+.sgs-figure .step-label {
+  fill: currentColor;
+  opacity: 0.62;
+  font-family: var(--vp-font-family-base);
+  font-size: 13px;
+}
+
+/* 连环传导图 */
+.sgs-figure .chain-arrow {
+  stroke: var(--sgs-fig-chain);
+  stroke-width: 1.8;
+  fill: none;
+}
+
+.sgs-figure .chain-head {
+  fill: var(--sgs-fig-chain);
+  stroke: none;
+}
+
+.sgs-figure .fire-arrow {
+  stroke: var(--sgs-fig-fire);
+  stroke-width: 2;
+  fill: none;
+}
+
+.sgs-figure .fire-head {
+  fill: var(--sgs-fig-fire);
+  stroke: none;
+}
+
+.sgs-figure .tag-label {
+  fill: currentColor;
+  font-family: var(--vp-font-family-base);
+  opacity: 0.85;
+}
+
+.sgs-figure .tag-label--hit {
+  font-weight: 600;
+  opacity: 1;
+}
+
+.sgs-figure .tag-box {
+  fill: var(--sgs-fig-fill);
+  stroke: var(--sgs-fig-line);
+  stroke-width: 1;
+  opacity: 0.9;
+}
+
+/* ===== Mermaid 图：居中，并统一成书页配色（明暗通用） ===== */
+.vp-doc .mermaid {
+  margin: 24px 0;
+}
+
+.vp-doc .mermaid > svg {
+  display: block;
+  margin-inline: auto;
+}
+
+.vp-doc .mermaid svg .node rect,
+.vp-doc .mermaid svg .node polygon,
+.vp-doc .mermaid svg .node circle,
+.vp-doc .mermaid svg .node ellipse {
+  fill: var(--sgs-fig-fill) !important;
+  stroke: var(--sgs-fig-line) !important;
+}
+
+.vp-doc .mermaid svg .nodeLabel,
+.vp-doc .mermaid svg .label,
+.vp-doc .mermaid svg foreignObject div,
+.vp-doc .mermaid svg foreignObject span,
+.vp-doc .mermaid svg .cluster-label,
+.vp-doc .mermaid svg .cluster span {
+  color: var(--sgs-fig-text) !important;
+}
+
+.vp-doc .mermaid svg .edgePath .path,
+.vp-doc .mermaid svg path.flowchart-link,
+.vp-doc .mermaid svg path.relation {
+  stroke: var(--sgs-fig-line) !important;
+}
+
+.vp-doc .mermaid svg marker path {
+  fill: var(--sgs-fig-line) !important;
+  stroke: var(--sgs-fig-line) !important;
+}
+
+.vp-doc .mermaid svg .cluster rect {
+  fill: var(--sgs-fig-cluster) !important;
+  stroke: var(--sgs-fig-cluster-border) !important;
+}
+
+.vp-doc .mermaid svg .edgeLabel,
+.vp-doc .mermaid svg .edgeLabel span,
+.vp-doc .mermaid svg .edgeLabel p {
+  background: transparent !important;
+  color: var(--sgs-fig-text) !important;
+}

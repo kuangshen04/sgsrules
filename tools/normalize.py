@@ -15,7 +15,8 @@ CJK = r"\u3000-\u303f\u4e00-\u9fff\uff00-\uffef"
 PAIR = re.compile(rf"<([^<>\n]{{0,60}}?[{CJK}][^<>\n]{{0,60}}?)>")
 # 合法的 HTML 标签不参与「句子成分标记」转换
 HTML_TAG = re.compile(
-    r"</?(?:details|summary|br|hr|sub|sup|kbd|b|i|em|strong|code|span|div|p|table|tr|td|th)\b[^<>]*>",
+    r"</?(?:details|summary|br|hr|sub|sup|kbd|b|i|em|strong|code|span|div|p|table|tr|td|th"
+    r"|SeatRing|Table3v3|ChainTransmission)\b[^<>]*>",
     re.I,
 )
 

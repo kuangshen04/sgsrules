@@ -1,4 +1,5 @@
 import { defineConfig } from 'vitepress'
+import { withMermaid } from 'vitepress-plugin-mermaid'
 
 // GitHub Pages 的「项目站点」部署在 https://<user>.github.io/<repo>/ 下，
 // 需要把 base 设成 /<repo>/；本地开发与自定义域名保持 /。
@@ -28,13 +29,39 @@ const ch04Events = [
   ['2.19 死亡事件', '/book/ch04/2-19-death'],
 ].map(([text, link]) => ({ text, link }))
 
-export default defineConfig({
+export default withMermaid(defineConfig({
   srcDir: 'docs',
   base,
   title: '三国杀官方规则集',
   description: '《三国杀游戏机制的创建与研究》· 凌天翼 著 · Markdown 版',
   lang: 'zh-CN',
   cleanUrls: false,
+  // 书中的示意图（流程图、关系图）用 Mermaid 重绘，配色取书页的赭红/墨色
+  mermaid: {
+    theme: 'base',
+    themeVariables: {
+      fontFamily: '"Noto Serif SC", "Songti SC", "SimSun", serif',
+      fontSize: '15px',
+      primaryColor: '#f3e7cf',
+      primaryBorderColor: '#8c4a3c',
+      primaryTextColor: '#3a2b26',
+      lineColor: '#8c4a3c',
+      secondaryColor: '#e8dcc4',
+      tertiaryColor: '#faf5ea',
+      clusterBkg: '#f7efe0',
+      clusterBorder: '#c9ab84',
+    },
+    flowchart: {
+      htmlLabels: true,
+      // 节点内长句按此宽度折行；配合页面正文宽度，避免整图被缩得过小
+      wrappingWidth: 240,
+      nodeSpacing: 22,
+      rankSpacing: 30,
+      padding: 8,
+      // 阶段子图的标题与首个节点之间留出空隙，避免压字
+      subGraphTitleMargin: { top: 6, bottom: 14 },
+    },
+  },
   themeConfig: {
     outline: { level: [2, 3], label: '本页目录' },
     nav: [
@@ -147,4 +174,4 @@ export default defineConfig({
     darkModeSwitchLabel: '主题',
     outlineLabel: '本页目录',
   },
-})
+}))
