@@ -13,6 +13,11 @@ DOCS = os.path.join(ROOT, "docs")
 
 CJK = r"\u3000-\u303f\u4e00-\u9fff\uff00-\uffef"
 PAIR = re.compile(rf"<([^<>\n]{{0,60}}?[{CJK}][^<>\n]{{0,60}}?)>")
+# 合法的 HTML 标签不参与「句子成分标记」转换
+HTML_TAG = re.compile(
+    r"</?(?:details|summary|br|hr|sub|sup|kbd|b|i|em|strong|code|span|div|p|table|tr|td|th)\b[^<>]*>",
+    re.I,
+)
 
 
 def fix(text):
@@ -29,6 +34,7 @@ def fix(text):
         return f"\x00{len(comments)-1}\x00"
 
     text = re.sub(r"<!--.*?-->", stash, text, flags=re.S)
+    text = HTML_TAG.sub(stash, text)
     # <一名角色> -> ＜一名角色＞
     text = PAIR.sub(lambda m: f"＜{m.group(1)}＞", text)
     # remaining short angle-bracket spans (e.g. <X>, <……>) are sentence-part marks too
