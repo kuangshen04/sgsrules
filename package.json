@@ -1,7 +1,7 @@
 {
   "name": "sgsrules",
   "version": "1.0.0",
-  "description": "",
+  "description": "三国杀规则集：官方规则集与无名杀规则集",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
