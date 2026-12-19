@@ -34,23 +34,22 @@
 
 ## A.3 关键实现点索引
 
-| 主题 | 实现点（函数/文件） |
-| --- | --- |
-| 事件生命周期 | `GameEvent.loop`、`GameEvent.trigger`、`GameEvent.finish/cancel/untrigger` |
-| 技能排序 | `GameEvent.trigger`（doingList）、`content.arrangeTrigger`、`get.priority` |
-| 技能发动 | `content.createTrigger`、`game.createTrigger` |
-| 使用牌 | `content.chooseToUse`、`content.useCard`、`content.chooseToRespond`、`content.respond` |
-| 目标合法性 | `lib.filter.targetEnabled*`、`lib.filter.targetInRange`、`lib.filter.cardUsable` |
-| 无懈可击 | `card/standard.js` 的 `_wuxie`、`card/standard.js` 的 `wuxie` |
-| 牌的移动 | `content.lose`、`content.gain`、`content.discard`、`content.draw` |
-| 判定 | `content.judge`、`content.phaseJudge` |
-| 伤害 | `content.damage`、`content.changeHp`、`content.recover`、`content.loseHp` |
-| 濒死/死亡 | `content.dying`、`content._save`、`content.die` |
-| 连环 | `skill.js` 的 `_lianhuan`、`_lianhuan4` |
-| 身份场胜负 | `mode/identity.js` 的 `checkResult` |
-| 身份场奖惩 | `mode/identity.js` 的 `dieAfter2` |
-| 身份场选将 | `mode/identity.js` 的 `chooseCharacter` |
-| 卡牌定义 | `card/standard.js`、`card/extra.js` 的 `card` / `skill` / `list` 段 |
+以下行号以锚点提交 `7aa5e00` 为准；路径仍相对 `apps/core/`。本表用于复核正文，不另行定义规则。
+
+| 主题 | 实现点（函数/文件） | 核对要点 |
+| --- | --- | --- |
+| 事件生命周期 | `noname/library/element/gameEvent.ts:247–292`（`loop`）、`462–503`（`trigger`）、`650–713`（`untrigger/cancel/neutralize`） | 公共与牌名通知、忽略已结束事件、无效与取消的区别 |
+| 技能排序 | `noname/library/element/gameEvent.ts:497–540,623–642`（`trigger`）、`noname/library/element/content.ts:4018–4068`（`arrangeTrigger`） | 普通组按座次结清；最先/最后组独立跨角色队列；同角色内才比优先级 |
+| 回合与轮次 | `noname/library/element/content.ts:3845–3871`（`phaseLoop`）、`4664–4739`（`phase`） | 轮末在回合外；回合前置仍读旧轮；随后递增、离场计数、记录与轮首 |
+| 使用牌与四个目标时机 | `noname/library/element/content.ts:10154–10244`（`_triggerTo`）、`10345–10368`（逐目标效果事件） | 各组独立记录已处理目标；每次重读父事件当前目标；以公共与牌名通知推进 |
+| 无懈可击 | `card/standard.js:4226–4255`（`_wuxie`）、`3130–3140`、`noname/library/element/gameEvent.ts:692–712` | 普通锦囊听目标的公共开始，延时锦囊听阶段判定；有效无懈使普通目标事件 `neutralize` |
+| 【借刀杀人】 | `card/standard.js:2972–3027`、`noname/library/element/player.js:7726–7742` | `singleCard` 仅保留一名结算目标；出杀对象经 `addedTarget` 传给效果 |
+| 判定与判定阶段 | `noname/library/element/content.ts:4932–4981`（`phaseJudge`）、`noname/library/element/player.js:15796` | 新延时牌插首；阶段开始后正向取快照并 `shift`，移出后才询问无懈、判定 |
+| 伤害与来源 | `noname/library/element/player.js:8905–9013`（`damage`、`filterStop`）、`noname/library/element/content.ts:12039–12163,12224–12228` | 进入触发和调度下一效果前复查；死亡来源清空；依次四个调整窗口与零伤害 |
+| 连环 | `noname/library/skill.js:2022–2079`（`_lianhuan`、`_lianhuan4`）、`noname/library/element/content.ts:12156–12163,12323–12371` | 体力变化时解除横置并标记原始伤害；濒死之后按座次快照传播，目标轮到时复查 |
+| 死亡与弃置 | `noname/library/element/content.ts:12535–12618,10903–10913`、`noname/library/element/player.js:8060–8095` | 死亡确认与胜负、死亡时点、离场、强制弃置、奖惩、死亡后；强制弃置仍走 `discard` |
+| 身份场奖惩 | `mode/identity.js:3101–3149` | 反贼奖励；主公杀忠臣使用 `modedDiscard`，不等同死者离场的强制清理 |
+| 技能发动与其他卡牌 | `content.createTrigger`、`game.createTrigger`；`lib.filter.targetEnabled*`、`targetInRange`、`cardUsable`；`content.chooseToUse`、`useCard`、`chooseToRespond`、`respond`、`lose`、`gain`、`draw`、`judge`、`recover`、`loseHp`、`dying`、`_save` | 属于原业务化取样的其余流程；本文档复核未扩大其覆盖范围 |
 
 ## A.4 实现层观察（与规则正文无关）
 
